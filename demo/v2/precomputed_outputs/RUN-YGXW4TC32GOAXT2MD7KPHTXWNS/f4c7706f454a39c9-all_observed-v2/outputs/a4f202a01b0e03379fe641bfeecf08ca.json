@@ -1,0 +1,623 @@
+{
+  "calls_used": 7,
+  "evidence_sha256": "372a95ecc96681a973cf6443c6b2f30a8198765cdfa6a715087e3e02266f322d",
+  "generated_at": "2026-12-06T09:52:07Z",
+  "generator": {
+    "claude_code_version": "2.1.337 (Claude Code)",
+    "model_id": "claude-opus-5-5",
+    "model_id_source": "operator",
+    "tool": "interactive Claude Code"
+  },
+  "key": "a4f202a01b0e03379fe641bfeecf08ca9ab54a5ba1d954310d8bcf90a8c4737f",
+  "output": {
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "claims": [
+      {
+        "claim_id": "C1",
+        "evidence_ids": [
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000005",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000007",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000009",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000014",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000015",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000018",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000019",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000020"
+        ],
+        "text": "In this primary session the selected timeline shows entry on the financials page and income statement goal events, then repeated clicks on the download button: the earlier attempts are followed by failed export.get requests and download failures with request_failed, and a later attempt is followed by a successful export.get request and a download success before the session ends with reason completed."
+      },
+      {
+        "claim_id": "C2",
+        "evidence_ids": [
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000005",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000007",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000009",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000014",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000015",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000018",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000019",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000020"
+        ],
+        "text": "In this primary session the selected timeline shows the same order: income statement goal events, then download clicks whose earlier attempts end in failed export.get requests and download failures, and a later attempt that ends in a successful export.get request and a download success before the session ends with reason completed."
+      },
+      {
+        "claim_id": "C3",
+        "evidence_ids": [
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000004",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000006",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000009",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000012",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000013",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000016",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000017",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000018"
+        ],
+        "text": "In this primary session the selected timeline shows a download click soon after page load that ends in a failed export.get request and a download failure, then an income statement goal event, a further failed attempt, and a later attempt with a successful export.get request and a download success before the session ends with reason completed."
+      },
+      {
+        "claim_id": "C4",
+        "evidence_ids": [
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000004",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000006",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000009",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000012",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000013",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000016",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000017",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000018"
+        ],
+        "text": "In this primary session the selected timeline shows the same order as the other early-download session: a download click ending in a failed export.get request and a download failure, an income statement goal event, a further failed attempt, then a successful export.get request and a download success before the session ends with reason completed."
+      },
+      {
+        "claim_id": "C5",
+        "evidence_ids": [
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000015",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000019",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000015",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000019",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000013",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000017",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000013",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000017"
+        ],
+        "text": "Across all primary sessions, download attempts on the financials page are followed by failed export.get requests and download failures with request_failed, and each session later shows a successful export.get request and a download success in the same visit after repeated clicks on the same download button."
+      },
+      {
+        "claim_id": "C6",
+        "evidence_ids": [
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000008",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000010",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000016",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000008",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000013",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000018",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000025"
+        ],
+        "text": "The contrast sessions that start on the financials page show tab changes and a quarterly period filter with statement, period comparison and period change goal events; their selected timelines hold no download or export events, which does not show that no download was tried."
+      },
+      {
+        "claim_id": "C7",
+        "evidence_ids": [
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000001",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000010",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000014"
+        ],
+        "text": "A contrast session enters on the home page, submits a search, opens a result and reaches the financials page, where an income statement goal event appears before the session ends with reason completed; its path differs from the primary sessions, which enter directly on the financials page."
+      }
+    ],
+    "counterexamples": [],
+    "journeys": [
+      {
+        "breakpoint_evidence_id": "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010",
+        "claim_ids": [
+          "C1",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Download a CSV export from the financials page, based on repeated download clicks and CSV download attempts.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-3MZSMCFBVNRDZHDTX5XVYUJZB4",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000001",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000002",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000003"
+            ],
+            "label": "Session starts on the financials page, page view and financials.get request succeeds"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000004",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000005",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000006"
+            ],
+            "label": "Layout shift, then income statement goal events for statement opened and periods compared"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000007",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000008",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000009",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010"
+            ],
+            "label": "Download click and CSV attempt; export.get fails and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000012",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000013",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000014",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000015"
+            ],
+            "label": "Repeat download click and CSV attempt; export.get fails again and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000016",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000017",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000018",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000019"
+            ],
+            "label": "Further download click and CSV attempt; export.get succeeds and download result is a success"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000020"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010",
+        "claim_ids": [
+          "C2",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Download a CSV export from the financials page, based on repeated download clicks and CSV download attempts.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-LSAFYAQJ2LW7CDV35WZRDNURRD",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000001",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000002",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000003"
+            ],
+            "label": "Session starts on the financials page, page view and financials.get request succeeds"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000004",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000005",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000006"
+            ],
+            "label": "Layout shift, then income statement goal events for statement opened and periods compared"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000007",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000008",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000009",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010"
+            ],
+            "label": "Download click and CSV attempt; export.get fails and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000012",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000013",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000014",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000015"
+            ],
+            "label": "Repeat download click and CSV attempt; export.get fails again and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000016",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000017",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000018",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000019"
+            ],
+            "label": "Further download click and CSV attempt; export.get succeeds and download result is a success"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000020"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007",
+        "claim_ids": [
+          "C3",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Download a CSV export from the financials page, based on download clicks soon after page load and repeated CSV download attempts.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-M7KSUXVA6VHUDA3TY4KTOYQC3I",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000001",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000002",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000003"
+            ],
+            "label": "Session starts on the financials page, page view and financials.get request succeeds"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000004",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000005",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000006",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007"
+            ],
+            "label": "Download click and CSV attempt; export.get fails and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000009"
+            ],
+            "label": "Income statement goal event for statement opened"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000010",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000011",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000012",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000013"
+            ],
+            "label": "Repeat download click and CSV attempt; export.get fails again and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000014",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000015",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000016",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000017"
+            ],
+            "label": "Further download click and CSV attempt; export.get succeeds and download result is a success"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000018"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007",
+        "claim_ids": [
+          "C4",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Download a CSV export from the financials page, based on download clicks soon after page load and repeated CSV download attempts.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-ROEGODFW747IVNRBZOQ35O6POU",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000001",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000002",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000003"
+            ],
+            "label": "Session starts on the financials page, page view and financials.get request succeeds"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000004",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000005",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000006",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007"
+            ],
+            "label": "Download click and CSV attempt; export.get fails and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000009"
+            ],
+            "label": "Income statement goal event for statement opened"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000010",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000011",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000012",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000013"
+            ],
+            "label": "Repeat download click and CSV attempt; export.get fails again and download result is a failure"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000014",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000015",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000016",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000017"
+            ],
+            "label": "Further download click and CSV attempt; export.get succeeds and download result is a success"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000018"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C6"
+        ],
+        "goal_certainty": "low",
+        "inferred_goal": "Review financial statements and change the period, based on a balance sheet tab change and a quarterly period filter; a download aim is not visible in the selected events.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000001",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000002",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000003"
+            ],
+            "label": "Session starts on the financials page, page view and financials.get request succeeds"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000004",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000005",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000006"
+            ],
+            "label": "Layout shift, then income statement goal events for statement opened and periods compared"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000007",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000008",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000009",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000010",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000011"
+            ],
+            "label": "Balance sheet tab click, tab change, content change and goal events"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000012",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000013",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000014",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015"
+            ],
+            "label": "Quarterly period click, filter change, content change and period changed goal event"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000016"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C6"
+        ],
+        "goal_certainty": "low",
+        "inferred_goal": "Review several financial statements and change the period, based on tab changes and a quarterly period filter; a download aim is not visible in the selected events.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000001",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000002",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000003"
+            ],
+            "label": "Session starts on the financials page, page view and financials.get request succeeds"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000004",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000005",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000006"
+            ],
+            "label": "Layout shift, then income statement goal events for statement opened and periods compared"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000007",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000008",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000009",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000010",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000011"
+            ],
+            "label": "Balance sheet tab click, tab change, content change and goal events"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000012",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000013",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000014",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000015",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000016"
+            ],
+            "label": "Cash flow tab click, tab change, content change and goal events"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000017",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000018",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000019",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000020"
+            ],
+            "label": "Return to the income statement tab with content change and statement opened goal event"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000021",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000022",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000023",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024"
+            ],
+            "label": "Quarterly period click, filter change, content change and period changed goal event"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000025"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C7"
+        ],
+        "goal_certainty": "low",
+        "inferred_goal": "Find a company through home page search and open its financials, based on a search submit, result open and an income statement goal event.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000001",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000002"
+            ],
+            "label": "Session starts on the home page with a page view"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000003",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000005",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000006"
+            ],
+            "label": "Search submit click, search submit, search result and content change"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000007",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000009",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000010",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000011"
+            ],
+            "label": "Result link click and result open, financials.get succeeds, financials page view and navigation response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013"
+            ],
+            "label": "Income statement goal event for statement opened"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000014"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      }
+    ],
+    "limitations": [
+      "Timelines are selected evidence only; events missing from them may still have happened, so gaps in sequence are not read as absent actions.",
+      "Contrast sessions are not matched to the primary sessions: their selected timelines hold no download events, and a contrast session enters from the home page, so the comparison speaks to path differences, not to download success.",
+      "No metrics were fetched, so this output states no rates or counts; the cause of the failed export.get requests is not shown by these events.",
+      "Inferred goals rest on clicks and download attempts only; intent is not observed directly."
+    ],
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "schema_version": "1.0",
+    "shared_pattern": "In every primary session the selected timeline shows download clicks on the financials page whose earlier CSV attempts are followed by failed export.get requests and download failures with request_failed, then a later attempt in the same visit with a successful export.get request and a download success. The failures appear regardless of whether income statement goal events come before or after the initial attempt."
+  },
+  "output_sha256": "2c08d8fcea919555cd0962e441a346e8cf7d43bc493a086cddfe33dcb139b342",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "journey",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "contrast_session_ids": [
+        "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "SES-3LKKR3JXLTSHFHN7FF27HFNCDD"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-financials-unknown-S10"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [],
+        "issue_id": "ISS-003",
+        "page_id": "financials",
+        "severity": "low",
+        "severity_status": "complete",
+        "title": "Financials export and download failures",
+        "why_flagged": "Each flagged session shows repeated failed export.get requests and failed download results on the financials page, which blocks the download outcome in those visits."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-3MZSMCFBVNRDZHDTX5XVYUJZB4",
+        "SES-LSAFYAQJ2LW7CDV35WZRDNURRD",
+        "SES-M7KSUXVA6VHUDA3TY4KTOYQC3I",
+        "SES-ROEGODFW747IVNRBZOQ35O6POU"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "requests": []
+}

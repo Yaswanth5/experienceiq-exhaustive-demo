@@ -1,0 +1,16 @@
+# Direct backend dependencies. requirements.lock pins these and everything they need.
+alembic==1.20.1
+fastapi==0.165.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+SQLAlchemy==2.1.9
+uvicorn==0.55.0
+
+# The 20-session smoke runner (python -m backend.simulation.runner). Its browser is
+# installed separately: python -m playwright install chromium
+playwright==1.65.3
+
+# Tests (FastAPI's test client uses httpx2; the live-server test uses httpx)
+httpx==0.29.0
+httpx2==2.17.0
+pytest==9.2.0

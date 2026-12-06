@@ -1,0 +1,308 @@
+{
+  "about": "Counts over the same plan units in both runs; synthetic visitors only; no significance claimed.",
+  "before": {
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "events": 1106
+  },
+  "after": {
+    "run_id": "RUN-5FOFQBPFX4UVD3PUW6F4DG6EA2",
+    "pack_sha256": "0d2cb450c452bdfdd3e5774d469803bbb029d47686d886d4787f81fb69fc0936",
+    "events": 1052,
+    "improvements": [
+      "keep_selection",
+      "loading_feedback",
+      "name_search",
+      "notice_in_flow"
+    ]
+  },
+  "rows": [
+    {
+      "group": "T4 notice (P5 problem visits)",
+      "measure": "viewport_cover events over the main button",
+      "visits": 4,
+      "before": 4,
+      "after": 0,
+      "change": -4,
+      "relative": "-100%"
+    },
+    {
+      "group": "T4 notice (P5 problem visits)",
+      "measure": "clicks caught by the notice layer",
+      "visits": 4,
+      "before": 12,
+      "after": 0,
+      "change": -12,
+      "relative": "-100%"
+    },
+    {
+      "group": "T4 notice (P5 problem visits)",
+      "measure": "clicks that reached the main button",
+      "visits": 4,
+      "before": 0,
+      "after": 4,
+      "change": 4,
+      "relative": "n/a"
+    },
+    {
+      "group": "T4 notice (P5 problem visits)",
+      "measure": "visits that reached Financials",
+      "visits": 4,
+      "before": 4,
+      "after": 4,
+      "change": 0,
+      "relative": "+0%"
+    },
+    {
+      "group": "T3 search (P4 problem visits)",
+      "measure": "searches submitted",
+      "visits": 4,
+      "before": 16,
+      "after": 4,
+      "change": -12,
+      "relative": "-75%"
+    },
+    {
+      "group": "T3 search (P4 problem visits)",
+      "measure": "searches with no result",
+      "visits": 4,
+      "before": 12,
+      "after": 0,
+      "change": -12,
+      "relative": "-100%"
+    },
+    {
+      "group": "T3 search (P4 problem visits)",
+      "measure": "searches with a result",
+      "visits": 4,
+      "before": 4,
+      "after": 4,
+      "change": 0,
+      "relative": "+0%"
+    },
+    {
+      "group": "T3 search (P4 problem visits)",
+      "measure": "results opened",
+      "visits": 4,
+      "before": 4,
+      "after": 4,
+      "change": 0,
+      "relative": "+0%"
+    },
+    {
+      "group": "T2 choices (P3 problem visits)",
+      "measure": "state_loss events",
+      "visits": 4,
+      "before": 4,
+      "after": 0,
+      "change": -4,
+      "relative": "-100%"
+    },
+    {
+      "group": "T2 choices (P3 problem visits)",
+      "measure": "statement or period changes",
+      "visits": 4,
+      "before": 16,
+      "after": 8,
+      "change": -8,
+      "relative": "-50%"
+    },
+    {
+      "group": "T1 loading (P1 problem visits)",
+      "measure": "statements requests that succeeded (200)",
+      "visits": 4,
+      "before": 0,
+      "after": 4,
+      "change": 4,
+      "relative": "n/a"
+    },
+    {
+      "group": "T1 loading (P1 problem visits)",
+      "measure": "statements requests ended without success",
+      "visits": 4,
+      "before": 4,
+      "after": 0,
+      "change": -4,
+      "relative": "-100%"
+    },
+    {
+      "group": "T1 loading (P1 problem visits)",
+      "measure": "visits that saw the loading notice (runner)",
+      "visits": 4,
+      "before": 0,
+      "after": 4,
+      "change": 4,
+      "relative": "n/a"
+    },
+    {
+      "group": "T1 loading (P1 problem visits)",
+      "measure": "visits that gave up waiting (runner)",
+      "visits": 4,
+      "before": 4,
+      "after": 0,
+      "change": -4,
+      "relative": "-100%"
+    }
+  ],
+  "goal_by_role": {
+    "problem": {
+      "visits": 24,
+      "before": 20,
+      "after": 24,
+      "completed_before": 20,
+      "completed_after": 24
+    },
+    "normal": {
+      "visits": 24,
+      "before": 24,
+      "after": 24,
+      "completed_before": 24,
+      "completed_after": 24
+    },
+    "lookalike": {
+      "visits": 12,
+      "before": 0,
+      "after": 0,
+      "completed_before": 8,
+      "completed_after": 8
+    },
+    "baseline": {
+      "visits": 10,
+      "before": 0,
+      "after": 0,
+      "completed_before": 10,
+      "completed_after": 10
+    }
+  },
+  "goal_by_problem": {
+    "P1": {
+      "visits": 4,
+      "goal_before": 0,
+      "goal_after": 4
+    },
+    "P2": {
+      "visits": 4,
+      "goal_before": 4,
+      "goal_after": 4
+    },
+    "P3": {
+      "visits": 4,
+      "goal_before": 4,
+      "goal_after": 4
+    },
+    "P4": {
+      "visits": 4,
+      "goal_before": 4,
+      "goal_after": 4
+    },
+    "P5": {
+      "visits": 4,
+      "goal_before": 4,
+      "goal_after": 4
+    },
+    "P6": {
+      "visits": 4,
+      "goal_before": 4,
+      "goal_after": 4
+    }
+  },
+  "regressions": {},
+  "verdicts": [
+    {
+      "code": "P1",
+      "rule": "S08",
+      "improvement": "loading_feedback",
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "0/4",
+      "goal_after": "4/4",
+      "verdict": "improved"
+    },
+    {
+      "code": "P2",
+      "rule": "S02",
+      "improvement": null,
+      "problem_before": "4/4",
+      "problem_after": "4/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "persisted"
+    },
+    {
+      "code": "P3",
+      "rule": "S12",
+      "improvement": "keep_selection",
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "improved"
+    },
+    {
+      "code": "P4",
+      "rule": "S04",
+      "improvement": "name_search",
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "improved"
+    },
+    {
+      "code": "P4",
+      "rule": "S03",
+      "improvement": "name_search",
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "improved"
+    },
+    {
+      "code": "P5",
+      "rule": "S02",
+      "improvement": "notice_in_flow",
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "improved"
+    },
+    {
+      "code": "P5",
+      "rule": "S01",
+      "improvement": "notice_in_flow",
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "improved"
+    },
+    {
+      "code": "P6",
+      "rule": "S10",
+      "improvement": null,
+      "problem_before": "4/4",
+      "problem_after": "4/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "verdict": "persisted"
+    }
+  ]
+}

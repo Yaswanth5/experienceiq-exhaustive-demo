@@ -1,0 +1,99 @@
+{
+  "fixed_calls": [
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-FXXYYX32EYVHXM6V7KOYXXWRTG",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-MAD3OBWB2C6K75LHIYH4TND6RJ",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-WFJXE27KFM5NDZMAJU7CKAKXJ4",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+      "tool": "get_session_timeline"
+    }
+  ],
+  "fixed_calls_used": 7,
+  "fixed_evidence_sha256": "16a5ffdab449f6e26e4007c7eeda2b022760473cbe55fd2f28b21ae810042637",
+  "key": "c32dcf4c2c55ce78d447cb091e6190bed8ed0125cd92e9e9a4ba854758884fdd",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "journey",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "contrast_session_ids": [
+        "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "SES-3LKKR3JXLTSHFHN7FF27HFNCDD"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-home-unknown-S01",
+          "CL-home-unknown-S02"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Visitors may click the banner repeatedly while it animates or to dismiss it, without being blocked from a task."
+        ],
+        "issue_id": "ISS-001",
+        "page_id": "home",
+        "severity": "medium",
+        "severity_status": "partial",
+        "title": "Repeated clicks on the home notice banner",
+        "why_flagged": "The same sessions show repeated clicks on the notice.banner element plus click hits under a related rule on that element, a pattern consistent with struggle to get a response from it."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-FXXYYX32EYVHXM6V7KOYXXWRTG",
+        "SES-MAD3OBWB2C6K75LHIYH4TND6RJ",
+        "SES-WFJXE27KFM5NDZMAJU7CKAKXJ4",
+        "SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": null
+}

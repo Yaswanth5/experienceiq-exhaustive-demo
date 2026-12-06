@@ -1,0 +1,872 @@
+{
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "voice": "Matilda (ElevenLabs premade voice)",
+  "model": "eleven_multilingual_v2",
+  "lead": 0.5,
+  "scenes": [
+    {
+      "id": "s01_intro",
+      "title": "ExperienceIQ",
+      "caption": "From negative interactions to reviewed, tested improvements",
+      "visual": {
+        "kind": "title",
+        "kicker": "Final demonstration",
+        "headline": "From negative interactions to reviewed, tested improvements",
+        "lines": [
+          "Fictional website \u00b7 invented data \u00b7 synthetic visitors",
+          "Everything runs locally on 127.0.0.1",
+          "Independent educational demonstration. Not affiliated with or endorsed by Nasdaq."
+        ]
+      },
+      "narration": "Welcome to ExperienceIQ, an educational demonstration of an evidence-first loop. It finds the moments where a website lets its visitors down, explains them from recorded evidence, lets a person decide what to change, and then tests only the approved changes in a controlled release. Everything runs locally, on a fictional website, with synthetic visitors. It is independent, and not affiliated with or endorsed by Nasdaq.",
+      "audio": "audio/s01_intro-51305bd13fefc3bc.mp3",
+      "speech_seconds": 27.91,
+      "subtitles": [
+        {
+          "text": "Welcome to ExperienceIQ, an educational demonstration of an evidence-first loop.",
+          "start": 0.0,
+          "end": 5.445
+        },
+        {
+          "text": "It finds the moments where a website lets its visitors down, explains them from recorded evidence,",
+          "start": 5.445,
+          "end": 11.865
+        },
+        {
+          "text": "lets a person decide what to change, and then tests only the approved changes in a controlled release.",
+          "start": 11.865,
+          "end": 18.111
+        },
+        {
+          "text": "Everything runs locally, on a fictional website, with synthetic visitors.",
+          "start": 18.111,
+          "end": 23.301
+        },
+        {
+          "text": "It is independent, and not affiliated with or endorsed by Nasdaq.",
+          "start": 23.301,
+          "end": 27.91
+        }
+      ],
+      "seconds": 29.41
+    },
+    {
+      "id": "s02_site",
+      "title": "Veridane Markets",
+      "caption": "Release 1.0: the fictional site as every ordinary visitor gets it",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_site10",
+        "src": "clips/c_site10.webm",
+        "recorded_seconds": 20.12
+      },
+      "narration": "The demonstration website is Veridane Markets, with one invented company, Zorvalune Works. A home page with search and a main button, a financials page with statements and an export, and a support page. This is release one point zero: the baseline.",
+      "audio": "audio/s02_site-9c230bca1a962d16.mp3",
+      "speech_seconds": 16.904,
+      "subtitles": [
+        {
+          "text": "The demonstration website is Veridane Markets, with one invented company, Zorvalune Works.",
+          "start": 0.0,
+          "end": 5.538
+        },
+        {
+          "text": "A home page with search and a main button, a financials page with statements and an export,",
+          "start": 5.538,
+          "end": 11.436
+        },
+        {
+          "text": "and a support page.",
+          "start": 11.436,
+          "end": 12.899
+        },
+        {
+          "text": "This is release one point zero: the baseline.",
+          "start": 12.899,
+          "end": 16.904
+        }
+      ],
+      "seconds": 18.4
+    },
+    {
+      "id": "s03_problems",
+      "title": "Planted problems",
+      "caption": "Release 1.0: a search by the company's name finds nothing",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_search10",
+        "src": "clips/c_search10.webm",
+        "recorded_seconds": 26.08
+      },
+      "narration": "Six negative interactions were planted on purpose. Here, a search by the company's name finds nothing, because release one point zero only matches the exact ticker. Others include slow statements with no feedback, an ignored first click, choices that disappear, a silent export failure, and a notice that covers the main button on phones.",
+      "audio": "audio/s03_problems-55e66758162c3ad8.mp3",
+      "speech_seconds": 21.641,
+      "subtitles": [
+        {
+          "text": "Six negative interactions were planted on purpose.",
+          "start": 0.0,
+          "end": 2.902
+        },
+        {
+          "text": "Here, a search by the company's name finds nothing, because release one point zero only matches the exact ticker.",
+          "start": 2.902,
+          "end": 10.542
+        },
+        {
+          "text": "Others include slow statements with no feedback, an ignored first click, choices that disappear,",
+          "start": 10.542,
+          "end": 17.055
+        },
+        {
+          "text": "a silent export failure, and a notice that covers the main button on phones.",
+          "start": 17.055,
+          "end": 21.641
+        }
+      ],
+      "seconds": 23.14
+    },
+    {
+      "id": "s04_simulation",
+      "title": "Synthetic visitors",
+      "caption": "One seeded plan \u00b7 matched pairs \u00b7 look-alikes \u00b7 baseline visits",
+      "visual": {
+        "kind": "stats",
+        "items": [
+          [
+            "70",
+            "synthetic visits"
+          ],
+          [
+            "6 \u00d7 4",
+            "planted problems \u00d7 matched pairs"
+          ],
+          [
+            "6",
+            "harmless look-alikes"
+          ],
+          [
+            "10",
+            "baseline visits"
+          ],
+          [
+            "31 / 39",
+            "desktop / mobile"
+          ],
+          [
+            "1",
+            "new database per run"
+          ]
+        ]
+      },
+      "narration": "Seventy synthetic visitors ran in a real browser from one seeded plan. Each planted problem has four problem visits, each matched with a normal visit that shares its device, persona and seed. Six harmless look-alikes and ten baseline visits check that normal behaviour is not flagged.",
+      "audio": "audio/s04_simulation-1067dc1a0d028925.mp3",
+      "speech_seconds": 20.387,
+      "subtitles": [
+        {
+          "text": "Seventy synthetic visitors ran in a real browser from one seeded plan.",
+          "start": 0.0,
+          "end": 4.563
+        },
+        {
+          "text": "Each planted problem has four problem visits, each matched with a normal visit that shares its device,",
+          "start": 4.563,
+          "end": 11.575
+        },
+        {
+          "text": "persona and seed.",
+          "start": 11.575,
+          "end": 13.235
+        },
+        {
+          "text": "Six harmless look-alikes and ten baseline visits check that normal behaviour is not flagged.",
+          "start": 13.235,
+          "end": 20.387
+        }
+      ],
+      "seconds": 21.89
+    },
+    {
+      "id": "s05_events",
+      "title": "Event collection",
+      "caption": "Approved event codes only; typed words are never recorded",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_simulation",
+        "src": "clips/c_simulation.webm",
+        "recorded_seconds": 23.09
+      },
+      "narration": "The tracker sends only approved event codes: clicks and responses, searches, requests, downloads, covered controls, and lost choices. A search sends a phrase code and a length, never the words. The local API checks every event, and every visit was stored completely.",
+      "audio": "audio/s05_events-ec958ac4dd14c99d.mp3",
+      "speech_seconds": 19.04,
+      "subtitles": [
+        {
+          "text": "The tracker sends only approved event codes: clicks and responses, searches, requests, downloads,",
+          "start": 0.0,
+          "end": 6.745
+        },
+        {
+          "text": "covered controls, and lost choices.",
+          "start": 6.745,
+          "end": 9.323
+        },
+        {
+          "text": "A search sends a phrase code and a length, never the words.",
+          "start": 9.323,
+          "end": 13.433
+        },
+        {
+          "text": "The local API checks every event, and every visit was stored completely.",
+          "start": 13.433,
+          "end": 19.04
+        }
+      ],
+      "seconds": 20.54
+    },
+    {
+      "id": "s06_evidence",
+      "title": "Evidence pack",
+      "caption": "Rules S01\u2013S12 \u00b7 clusters \u00b7 an evidence ID for every event \u00b7 hashed",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_evidence",
+        "src": "clips/c_evidence.webm",
+        "recorded_seconds": 28.49
+      },
+      "narration": "The events become an evidence pack, with data-quality checks, twelve deterministic rules, clusters, and an evidence identifier for every event. The pack carries its own hash, and every agent output is bound to it. In release one point zero, each planted problem fired its rule in all four problem visits, and in no matched normal visit.",
+      "audio": "audio/s06_evidence-b326647484940337.mp3",
+      "speech_seconds": 24.242,
+      "subtitles": [
+        {
+          "text": "The events become an evidence pack, with data-quality checks, twelve deterministic rules, clusters,",
+          "start": 0.0,
+          "end": 6.78
+        },
+        {
+          "text": "and an evidence identifier for every event.",
+          "start": 6.78,
+          "end": 9.462
+        },
+        {
+          "text": "The pack carries its own hash, and every agent output is bound to it.",
+          "start": 9.462,
+          "end": 14.64
+        },
+        {
+          "text": "In release one point zero, each planted problem fired its rule in all four problem visits, and in no matched normal visit.",
+          "start": 14.64,
+          "end": 24.242
+        }
+      ],
+      "seconds": 25.74
+    },
+    {
+      "id": "s07_agents",
+      "title": "Four agents",
+      "caption": "Detection \u2192 journeys \u2192 root causes \u2192 recommendations, from the pack only",
+      "visual": {
+        "kind": "flow",
+        "steps": [
+          [
+            "Detection",
+            "clusters into issues"
+          ],
+          [
+            "Journeys",
+            "visits step by step"
+          ],
+          [
+            "Root causes",
+            "hypotheses, for and against"
+          ],
+          [
+            "Recommendations",
+            "changes tied to a hypothesis"
+          ]
+        ]
+      },
+      "narration": "Four specialist agents analysed only this pack: never the plan, and never the answer key. Detection grouped the clusters into five issues. The journey agent reconstructed each struggling visit. The root-cause agent formed hypotheses, with evidence for and against. A validator checked every citation, and rejected attempts are kept, not hidden.",
+      "audio": "audio/s07_agents-885ad7dfdbecf1c8.mp3",
+      "speech_seconds": 24.613,
+      "subtitles": [
+        {
+          "text": "Four specialist agents analysed only this pack: never the plan, and never the answer key.",
+          "start": 0.0,
+          "end": 6.467
+        },
+        {
+          "text": "Detection grouped the clusters into five issues.",
+          "start": 6.467,
+          "end": 10.043
+        },
+        {
+          "text": "The journey agent reconstructed each struggling visit.",
+          "start": 10.043,
+          "end": 13.886
+        },
+        {
+          "text": "The root-cause agent formed hypotheses, with evidence for and against.",
+          "start": 13.886,
+          "end": 18.947
+        },
+        {
+          "text": "A validator checked every citation, and rejected attempts are kept, not hidden.",
+          "start": 18.947,
+          "end": 24.613
+        }
+      ],
+      "seconds": 26.11
+    },
+    {
+      "id": "s08_findings",
+      "title": "Findings and hypotheses",
+      "caption": "Supported never means proven: no hypothesis is marked verified",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_issues",
+        "src": "clips/c_issues.webm",
+        "recorded_seconds": 15.38
+      },
+      "narration": "Each finding shows its hypotheses, the evidence for and against, what would disprove them, and what evidence is still missing. Supported means the cited events support it. It never means proven.",
+      "audio": "audio/s08_findings-13aa51a11905daa7.mp3",
+      "speech_seconds": 12.585,
+      "subtitles": [
+        {
+          "text": "Each finding shows its hypotheses, the evidence for and against, what would disprove them, and what evidence is still missing.",
+          "start": 0.0,
+          "end": 7.57
+        },
+        {
+          "text": "Supported means the cited events support it.",
+          "start": 7.57,
+          "end": 10.681
+        },
+        {
+          "text": "It never means proven.",
+          "start": 10.681,
+          "end": 12.585
+        }
+      ],
+      "seconds": 14.09
+    },
+    {
+      "id": "s09_recs",
+      "title": "13 recommendations",
+      "caption": "Score = reach \u00d7 severity \u00d7 evidence \u00d7 impact \u00f7 effort (impact and effort uncalibrated)",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_recs",
+        "src": "clips/c_recs.webm",
+        "recorded_seconds": 21.38
+      },
+      "narration": "The recommendation agent proposed thirteen changes, ranked by a transparent score: reach, times severity, times evidence strength, times impact over effort. Impact and effort are the agent's own uncalibrated judgements, not measured outcomes.",
+      "audio": "audio/s09_recs-f6923a9a8b2b5203.mp3",
+      "speech_seconds": 17.833,
+      "subtitles": [
+        {
+          "text": "The recommendation agent proposed thirteen changes, ranked by a transparent score: reach, times severity,",
+          "start": 0.0,
+          "end": 7.663
+        },
+        {
+          "text": "times evidence strength, times impact over effort.",
+          "start": 7.663,
+          "end": 11.401
+        },
+        {
+          "text": "Impact and effort are the agent's own uncalibrated judgements, not measured outcomes.",
+          "start": 11.401,
+          "end": 17.833
+        }
+      ],
+      "seconds": 19.33
+    },
+    {
+      "id": "s10_review",
+      "title": "Human review",
+      "caption": "13 decisions, each with a reason, in a verified hash-chained log",
+      "visual": {
+        "kind": "decisions",
+        "counts": [
+          [
+            "Approved",
+            4
+          ],
+          [
+            "Needs more evidence",
+            7
+          ],
+          [
+            "Rejected",
+            2
+          ]
+        ],
+        "approved": [
+          "REC-001 \u2192 T4",
+          "REC-006 \u2192 T3",
+          "REC-016 \u2192 T2",
+          "REC-021 \u2192 T1"
+        ]
+      },
+      "narration": "Then a person decided all thirteen. Four were approved, seven need more evidence, and two were rejected, each with a written reason. Every decision sits in a hash-chained log, so any edit, deletion or reordering is detected.",
+      "audio": "audio/s10_review-ab242d2f9db4c3ee.mp3",
+      "speech_seconds": 16.161,
+      "subtitles": [
+        {
+          "text": "Then a person decided all thirteen.",
+          "start": 0.0,
+          "end": 2.531
+        },
+        {
+          "text": "Four were approved, seven need more evidence, and two were rejected, each with a written reason.",
+          "start": 2.531,
+          "end": 9.207
+        },
+        {
+          "text": "Every decision sits in a hash-chained log, so any edit, deletion or reordering is detected.",
+          "start": 9.207,
+          "end": 16.161
+        }
+      ],
+      "seconds": 17.66
+    },
+    {
+      "id": "s11_log",
+      "title": "Decision log",
+      "caption": "Only the four approved prepared changes can be switched on: T2, T1, T3, T4",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_review",
+        "src": "clips/c_review.webm",
+        "recorded_seconds": 24.5
+      },
+      "narration": "Only the four approved prepared changes can be switched on. T one adds loading feedback and a retry. T two keeps the visitor's statement choices. T three finds the company by name. And T four moves the notice into the page, with a dismiss button. Rejected and deferred items activate nothing.",
+      "audio": "audio/s11_log-d295b2f2e8a3885c.mp3",
+      "speech_seconds": 19.923,
+      "subtitles": [
+        {
+          "text": "Only the four approved prepared changes can be switched on.",
+          "start": 0.0,
+          "end": 3.297
+        },
+        {
+          "text": "T one adds loading feedback and a retry.",
+          "start": 3.297,
+          "end": 6.351
+        },
+        {
+          "text": "T two keeps the visitor's statement choices.",
+          "start": 6.351,
+          "end": 9.485
+        },
+        {
+          "text": "T three finds the company by name.",
+          "start": 9.485,
+          "end": 12.098
+        },
+        {
+          "text": "And T four moves the notice into the page, with a dismiss button.",
+          "start": 12.098,
+          "end": 16.416
+        },
+        {
+          "text": "Rejected and deferred items activate nothing.",
+          "start": 16.416,
+          "end": 19.923
+        }
+      ],
+      "seconds": 21.42
+    },
+    {
+      "id": "s12_t3",
+      "title": "Release 1.1 \u00b7 T3",
+      "caption": "The same kind of name search now finds the company",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_t3",
+        "src": "clips/c_t3.webm",
+        "recorded_seconds": 12.66
+      },
+      "narration": "This is release one point one. The same kind of name search now finds the company, while a word from the middle of the name still finds nothing, so matching stays precise.",
+      "audio": "audio/s12_t3-f775bd8cac8a148a.mp3",
+      "speech_seconds": 10.031,
+      "subtitles": [
+        {
+          "text": "This is release one point one.",
+          "start": 0.0,
+          "end": 1.95
+        },
+        {
+          "text": "The same kind of name search now finds the company, while a word from the middle of the name still finds nothing,",
+          "start": 1.95,
+          "end": 7.941
+        },
+        {
+          "text": "so matching stays precise.",
+          "start": 7.941,
+          "end": 10.031
+        }
+      ],
+      "seconds": 11.53
+    },
+    {
+      "id": "s13_t4",
+      "title": "Release 1.1 \u00b7 T4",
+      "caption": "The notice sits in the page flow and can be dismissed",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_t4",
+        "phone": true,
+        "src": "clips/c_t4.webm",
+        "recorded_seconds": 12.81
+      },
+      "narration": "On a phone, the notice is now part of the page instead of an invisible layer over the main button. It can be dismissed, and the main button works with the first tap.",
+      "audio": "audio/s13_t4-d2da69f6210fa981.mp3",
+      "speech_seconds": 10.356,
+      "subtitles": [
+        {
+          "text": "On a phone, the notice is now part of the page instead of an invisible layer over the main button.",
+          "start": 0.0,
+          "end": 5.759
+        },
+        {
+          "text": "It can be dismissed, and the main button works with the first tap.",
+          "start": 5.759,
+          "end": 10.356
+        }
+      ],
+      "seconds": 11.86
+    },
+    {
+      "id": "s14_t1",
+      "title": "Release 1.1 \u00b7 T1",
+      "caption": "A loading notice appears only when the statements are slow",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_t1",
+        "src": "clips/c_t1.webm",
+        "recorded_seconds": 15.03
+      },
+      "narration": "On the financials page, a loading notice now appears when the statements are slow; here they are held back on purpose. A fast load never flashes it, and a failed load offers a try-again button.",
+      "audio": "audio/s14_t1-a734856817280e5b.mp3",
+      "speech_seconds": 12.121,
+      "subtitles": [
+        {
+          "text": "On the financials page, a loading notice now appears when the statements are slow; here they are held back on purpose.",
+          "start": 0.0,
+          "end": 6.954
+        },
+        {
+          "text": "A fast load never flashes it, and a failed load offers a try-again button.",
+          "start": 6.954,
+          "end": 12.121
+        }
+      ],
+      "seconds": 13.62
+    },
+    {
+      "id": "s15_t2",
+      "title": "Release 1.1 \u00b7 T2",
+      "caption": "Statement choices survive a visit to Support",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_t2",
+        "src": "clips/c_t2.webm",
+        "recorded_seconds": 12.95
+      },
+      "narration": "Choose the balance sheet and quarterly figures, visit support, and come back: the choices are kept. A fresh visit still starts from the defaults.",
+      "audio": "audio/s15_t2-3f7adbc29d40f805.mp3",
+      "speech_seconds": 9.799,
+      "subtitles": [
+        {
+          "text": "Choose the balance sheet and quarterly figures, visit support, and come back: the choices are kept.",
+          "start": 0.0,
+          "end": 6.327
+        },
+        {
+          "text": "A fresh visit still starts from the defaults.",
+          "start": 6.327,
+          "end": 9.799
+        }
+      ],
+      "seconds": 11.3
+    },
+    {
+      "id": "s16_results",
+      "title": "Before and after",
+      "caption": "Same plan and seeds \u00b7 each visit compared with itself \u00b7 4 pairs per problem",
+      "visual": {
+        "kind": "bars",
+        "bars": [
+          {
+            "label": "P1 S08",
+            "before": 4,
+            "after": 0,
+            "pairs": 4,
+            "verdict": "improved",
+            "change": "T1"
+          },
+          {
+            "label": "P2 S02",
+            "before": 4,
+            "after": 4,
+            "pairs": 4,
+            "verdict": "persisted",
+            "change": "none"
+          },
+          {
+            "label": "P3 S12",
+            "before": 4,
+            "after": 0,
+            "pairs": 4,
+            "verdict": "improved",
+            "change": "T2"
+          },
+          {
+            "label": "P4 S04",
+            "before": 4,
+            "after": 0,
+            "pairs": 4,
+            "verdict": "improved",
+            "change": "T3"
+          },
+          {
+            "label": "P4 S03",
+            "before": 4,
+            "after": 0,
+            "pairs": 4,
+            "verdict": "improved",
+            "change": "T3"
+          },
+          {
+            "label": "P5 S02",
+            "before": 4,
+            "after": 0,
+            "pairs": 4,
+            "verdict": "improved",
+            "change": "T4"
+          },
+          {
+            "label": "P5 S01",
+            "before": 4,
+            "after": 0,
+            "pairs": 4,
+            "verdict": "improved",
+            "change": "T4"
+          },
+          {
+            "label": "P6 S10",
+            "before": 4,
+            "after": 4,
+            "pairs": 4,
+            "verdict": "persisted",
+            "change": "none"
+          }
+        ]
+      },
+      "narration": "Release one point one ran the same seventy visits with the same seeds, and each visit was compared with itself. For all four approved changes, the planted signal went from four of four problem visits to zero of four, and every one of those problem visits reached its goal. The two problems without an approved change persisted, as expected. Regressions in normal, look-alike or baseline visits: zero. With four visits per problem, these are counts, not statistically significant rates.",
+      "audio": "audio/s16_results-8f52f9c7a1cbfbfc.mp3",
+      "speech_seconds": 33.298,
+      "subtitles": [
+        {
+          "text": "Release one point one ran the same seventy visits with the same seeds, and each visit was compared with itself.",
+          "start": 0.0,
+          "end": 7.117
+        },
+        {
+          "text": "For all four approved changes, the planted signal went from four of four problem visits to zero of four,",
+          "start": 7.117,
+          "end": 14.489
+        },
+        {
+          "text": "and every one of those problem visits reached its goal.",
+          "start": 14.489,
+          "end": 17.775
+        },
+        {
+          "text": "The two problems without an approved change persisted, as expected.",
+          "start": 17.775,
+          "end": 22.349
+        },
+        {
+          "text": "Regressions in normal, look-alike or baseline visits: zero.",
+          "start": 22.349,
+          "end": 27.4
+        },
+        {
+          "text": "With four visits per problem, these are counts, not statistically significant rates.",
+          "start": 27.4,
+          "end": 33.298
+        }
+      ],
+      "seconds": 34.8
+    },
+    {
+      "id": "s17_qa",
+      "title": "Testing and quality",
+      "caption": "Every result copied from the tools' own summaries",
+      "visual": {
+        "kind": "checks",
+        "items": [
+          [
+            "Python (pytest -W error, full suite incl. Chromium browser tests)",
+            "1981 passed, 1 failed, 0 skipped"
+          ],
+          [
+            "Frontend unit tests (vitest)",
+            "258 passed (7 files)"
+          ],
+          [
+            "Type check",
+            "exit 0"
+          ],
+          [
+            "Production build",
+            "built; 304.5 kB JS, 6.0 kB CSS"
+          ],
+          [
+            "Release 1.1 browser tests (T1-T4)",
+            "16 passed (5 new for T1, T2, T4)"
+          ],
+          [
+            "Agent store integrity",
+            "all four store versions intact"
+          ],
+          [
+            "Preserved historical artefacts",
+            "152 of 152 unchanged"
+          ],
+          [
+            "Decision log",
+            "13 entries, chain intact, T1-T4 only"
+          ]
+        ]
+      },
+      "narration": "Everything was tested on this revision. The Python suite: 1981 passed, 1 failed, 0 skipped. The one failure is an older, intermittent ordering race that also occurs without these changes, and it is reported, not hidden. The site's two hundred and fifty-eight unit tests, the type check, the build, the browser tests for each change, and the integrity checks all passed.",
+      "audio": "audio/s17_qa-415664cbba4b4bbf.mp3",
+      "speech_seconds": 26.657,
+      "subtitles": [
+        {
+          "text": "Everything was tested on this revision.",
+          "start": 0.0,
+          "end": 1.974
+        },
+        {
+          "text": "The Python suite: 1981 passed, 1 failed, 0 skipped.",
+          "start": 1.974,
+          "end": 7.361
+        },
+        {
+          "text": "The one failure is an older, intermittent ordering race that also occurs without these changes,",
+          "start": 7.361,
+          "end": 13.549
+        },
+        {
+          "text": "and it is reported, not hidden.",
+          "start": 13.549,
+          "end": 15.999
+        },
+        {
+          "text": "The site's two hundred and fifty-eight unit tests, the type check, the build, the browser tests for each change,",
+          "start": 15.999,
+          "end": 23.998
+        },
+        {
+          "text": "and the integrity checks all passed.",
+          "start": 23.998,
+          "end": 26.657
+        }
+      ],
+      "seconds": 28.16
+    },
+    {
+      "id": "s18_limits",
+      "title": "Limitations and P2",
+      "caption": "5 of 6 planted problems found \u00b7 P2 missed and disclosed",
+      "visual": {
+        "kind": "clip",
+        "clip": "c_coverage",
+        "src": "clips/c_coverage.webm",
+        "recorded_seconds": 28.48
+      },
+      "narration": "Honest limits. The agents found five of the six planted problems. The ignored first click, P two, was missed: its signals shared a cluster with a harmless re-click look-alike, and the detection agent dismissed it. Clusters need an element dimension. The visitors are synthetic, the samples are small, and the authors planted the problems and wrote the changes.",
+      "audio": "audio/s18_limits-06ac5c76773601c5.mp3",
+      "speech_seconds": 24.288,
+      "subtitles": [
+        {
+          "text": "Honest limits.",
+          "start": 0.0,
+          "end": 1.045
+        },
+        {
+          "text": "The agents found five of the six planted problems.",
+          "start": 1.045,
+          "end": 4.4
+        },
+        {
+          "text": "The ignored first click, P two, was missed: its signals shared a cluster with a harmless re-click look-alike,",
+          "start": 4.4,
+          "end": 12.585
+        },
+        {
+          "text": "and the detection agent dismissed it.",
+          "start": 12.585,
+          "end": 14.803
+        },
+        {
+          "text": "Clusters need an element dimension.",
+          "start": 14.803,
+          "end": 17.462
+        },
+        {
+          "text": "The visitors are synthetic, the samples are small, and the authors planted the problems and wrote the changes.",
+          "start": 17.462,
+          "end": 24.288
+        }
+      ],
+      "seconds": 25.79
+    },
+    {
+      "id": "s19_close",
+      "title": "Summary",
+      "caption": "Evidence \u2192 human approval \u2192 controlled release",
+      "visual": {
+        "kind": "title",
+        "kicker": "Summary",
+        "headline": "Evidence \u2192 human approval \u2192 controlled release",
+        "lines": [
+          "Five issues \u00b7 13 recommendations \u00b7 13 human decisions",
+          "Released: T2, T1, T3, T4 \u00b7 improved 4 of 4 \u00b7 regressions 0",
+          "Synthetic visitors, small samples: no claim about real people"
+        ]
+      },
+      "narration": "In summary: privacy-safe evidence, evidence-bound agents, a person deciding every recommendation, and a controlled release measured under identical conditions. Every claim points at an event, every change at a decision, and every result at a rerun. Thank you for watching.",
+      "audio": "audio/s19_close-d70197ec1b4ff9b4.mp3",
+      "speech_seconds": 18.53,
+      "subtitles": [
+        {
+          "text": "In summary: privacy-safe evidence, evidence-bound agents, a person deciding every recommendation,",
+          "start": 0.0,
+          "end": 6.78
+        },
+        {
+          "text": "and a controlled release measured under identical conditions.",
+          "start": 6.78,
+          "end": 10.321
+        },
+        {
+          "text": "Every claim points at an event, every change at a decision, and every result at a rerun.",
+          "start": 10.321,
+          "end": 16.742
+        },
+        {
+          "text": "Thank you for watching.",
+          "start": 16.742,
+          "end": 18.53
+        }
+      ],
+      "seconds": 20.03
+    }
+  ],
+  "total_seconds": 394.82
+}

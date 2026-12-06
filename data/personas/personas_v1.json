@@ -1,0 +1,355 @@
+{
+  "catalogue": "personas",
+  "data_class": "simulated",
+  "version": 1,
+  "about": "Invented test catalogue for the fictional Veridane Markets site. Not research about real people.",
+  "personas": [
+    {
+      "persona_id": "P01",
+      "version": 1,
+      "label": "New investor",
+      "main_goal": "Understand a company",
+      "style": "Reads carefully and asks for help",
+      "settings": {
+        "skill": 0.2,
+        "patience": 0.6,
+        "reading_speed_wpm": 180,
+        "typing_speed_cpm": 120,
+        "retry_chance": 0.5,
+        "help_chance": 0.6,
+        "leave_after_failures": 3
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P02",
+      "version": 1,
+      "label": "Busy price checker",
+      "main_goal": "Get one number quickly",
+      "style": "Fast and direct",
+      "settings": {
+        "skill": 0.65,
+        "patience": 0.2,
+        "reading_speed_wpm": 300,
+        "typing_speed_cpm": 260,
+        "retry_chance": 0.3,
+        "help_chance": 0.05,
+        "leave_after_failures": 1
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P03",
+      "version": 1,
+      "label": "Active chart user",
+      "main_goal": "Study price movement",
+      "style": "Many quick actions",
+      "settings": {
+        "skill": 0.95,
+        "patience": 0.45,
+        "reading_speed_wpm": 320,
+        "typing_speed_cpm": 300,
+        "retry_chance": 0.6,
+        "help_chance": 0.05,
+        "leave_after_failures": 2
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P04",
+      "version": 1,
+      "label": "Dividend planner",
+      "main_goal": "Plan income",
+      "style": "Careful and steady",
+      "settings": {
+        "skill": 0.55,
+        "patience": 0.75,
+        "reading_speed_wpm": 200,
+        "typing_speed_cpm": 160,
+        "retry_chance": 0.7,
+        "help_chance": 0.3,
+        "leave_after_failures": 4
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P05",
+      "version": 1,
+      "label": "Finance student",
+      "main_goal": "Learn and collect data",
+      "style": "Explores",
+      "settings": {
+        "skill": 0.45,
+        "patience": 0.7,
+        "reading_speed_wpm": 230,
+        "typing_speed_cpm": 200,
+        "retry_chance": 0.6,
+        "help_chance": 0.4,
+        "leave_after_failures": 3
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P06",
+      "version": 1,
+      "label": "Professional analyst",
+      "main_goal": "Compare statements",
+      "style": "Keyboard and tabs",
+      "settings": {
+        "skill": 0.95,
+        "patience": 0.55,
+        "reading_speed_wpm": 350,
+        "typing_speed_cpm": 320,
+        "retry_chance": 0.5,
+        "help_chance": 0.02,
+        "leave_after_failures": 2
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "tab_enter",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": true,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P07",
+      "version": 1,
+      "label": "News reader",
+      "main_goal": "Follow events",
+      "style": "Skims",
+      "settings": {
+        "skill": 0.55,
+        "patience": 0.4,
+        "reading_speed_wpm": 380,
+        "typing_speed_cpm": 180,
+        "retry_chance": 0.3,
+        "help_chance": 0.1,
+        "leave_after_failures": 2
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P08",
+      "version": 1,
+      "label": "Screener user",
+      "main_goal": "Find matching stocks",
+      "style": "Tries many options",
+      "settings": {
+        "skill": 0.8,
+        "patience": 0.6,
+        "reading_speed_wpm": 260,
+        "typing_speed_cpm": 220,
+        "retry_chance": 0.7,
+        "help_chance": 0.1,
+        "leave_after_failures": 3
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P09",
+      "version": 1,
+      "label": "Cautious account creator",
+      "main_goal": "Join safely",
+      "style": "Checks each step",
+      "settings": {
+        "skill": 0.4,
+        "patience": 0.5,
+        "reading_speed_wpm": 170,
+        "typing_speed_cpm": 120,
+        "retry_chance": 0.5,
+        "help_chance": 0.4,
+        "leave_after_failures": 3
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P10",
+      "version": 1,
+      "label": "Mobile commuter",
+      "main_goal": "Finish quickly",
+      "style": "Small screen, short visits",
+      "settings": {
+        "skill": 0.6,
+        "patience": 0.25,
+        "reading_speed_wpm": 280,
+        "typing_speed_cpm": 150,
+        "retry_chance": 0.3,
+        "help_chance": 0.1,
+        "leave_after_failures": 1
+      },
+      "devices": [
+        "mobile"
+      ],
+      "input": {
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    },
+    {
+      "persona_id": "P11",
+      "version": 1,
+      "label": "Accessibility-focused visitor",
+      "main_goal": "Read and act comfortably",
+      "style": "Keyboard, large text, less motion",
+      "settings": {
+        "skill": 0.65,
+        "patience": 0.65,
+        "reading_speed_wpm": 200,
+        "typing_speed_cpm": 180,
+        "retry_chance": 0.6,
+        "help_chance": 0.2,
+        "leave_after_failures": 3
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "tab_enter",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": true,
+        "reduced_motion": true,
+        "text_scale": 1.5
+      },
+      "note": "One set of preferences. Not a model of all disabled people."
+    },
+    {
+      "persona_id": "P12",
+      "version": 1,
+      "label": "Returning organizer",
+      "main_goal": "Manage saved items",
+      "style": "Expects saved work",
+      "settings": {
+        "skill": 0.75,
+        "patience": 0.55,
+        "reading_speed_wpm": 260,
+        "typing_speed_cpm": 220,
+        "retry_chance": 0.6,
+        "help_chance": 0.1,
+        "leave_after_failures": 3
+      },
+      "devices": [
+        "desktop",
+        "mobile"
+      ],
+      "input": {
+        "desktop": "pointer",
+        "mobile": "touch"
+      },
+      "accessibility": {
+        "keyboard_first": false,
+        "reduced_motion": false,
+        "text_scale": 1.0
+      }
+    }
+  ]
+}

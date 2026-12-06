@@ -1,0 +1,289 @@
+{
+  "calls_used": 1,
+  "evidence_sha256": "7a85bb1427b67ccc2a3f0fc2ccda2e62082793c513a31deee00b3de9bfabf3ed",
+  "generated_at": "2026-12-06T15:26:16Z",
+  "generator": {
+    "claude_code_version": "2.1.337 (Claude Code)",
+    "model_id": "claude-opus-5-5",
+    "model_id_source": "operator",
+    "tool": "interactive Claude Code"
+  },
+  "key": "ab8bc28f3896aab8ec3388dd8565ed1134db2cd92dd755b4e0b71cfaee91e596",
+  "output": {
+    "claims": [
+      {
+        "claim_id": "C1",
+        "evidence_ids": [
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000004",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000005",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000006",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000004",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000005",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000006",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000004",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000005",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000006",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000004",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000005",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000006"
+        ],
+        "text": "On the home page, several visits show repeated clicks on the notice banner element within a short run of events."
+      },
+      {
+        "claim_id": "C2",
+        "evidence_ids": [
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000004",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000005",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000004",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000005",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000004",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000005",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000004",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000005"
+        ],
+        "text": "In the same visits, clicks on the enabled notice banner element are also flagged by a separate click rule."
+      },
+      {
+        "claim_id": "C3",
+        "evidence_ids": [
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000004",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000008",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000012",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000016",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000004",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000008",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000012",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000016",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000004",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000008",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000012",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000016",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000004",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000008",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000012",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000016"
+        ],
+        "text": "On the home page, several visits submit a series of searches in the same visit."
+      },
+      {
+        "claim_id": "C4",
+        "evidence_ids": [
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000005",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000009",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000013",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000005",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000009",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000013",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000005",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000009",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000013",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000005",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000009",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000013"
+        ],
+        "text": "The same home visits have a further flagged event right after each of several of those searches."
+      },
+      {
+        "claim_id": "C5",
+        "evidence_ids": [
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000009",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000014",
+          "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000015",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000009",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000014",
+          "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000015",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000006",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000012",
+          "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000013",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000006",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000012",
+          "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000013"
+        ],
+        "text": "On the financials page, several visits show repeated failed export requests and failed download results."
+      },
+      {
+        "claim_id": "C6",
+        "evidence_ids": [
+          "EV:SES-FT4RWWN3V2HO5GYTCNET25UHBH:000026",
+          "EV:SES-IZKK7OXEJDC5KZBSS2CKL6AEZD:000029",
+          "EV:SES-MNCX7LG67AMNRQKD72SYET5Q4H:000022",
+          "EV:SES-UPF7IBLZMFUJLY65LEUT2S7J6A:000026",
+          "EV:SES-VK2PI7G2LW6PZEFUPLCYBP52NX:000024",
+          "EV:SES-XHJ2U4LIVE4V7CQWPKFQQPOTJB:000025"
+        ],
+        "text": "On the financials page, several visits show a loss of chosen filter state, a rule marked as a direct symptom."
+      },
+      {
+        "claim_id": "C7",
+        "evidence_ids": [
+          "EV:SES-7F3XUF4U64446NYH2G73OF7EGB:000006",
+          "EV:SES-7F3XUF4U64446NYH2G73OF7EGB:000007",
+          "EV:SES-A5SMZIVFLQN2VAZV7ZJZBTEVUZ:000006",
+          "EV:SES-A5SMZIVFLQN2VAZV7ZJZBTEVUZ:000007",
+          "EV:SES-NQTDRZGTF2CZOKLNHUUZUYMA3X:000006",
+          "EV:SES-NQTDRZGTF2CZOKLNHUUZUYMA3X:000007",
+          "EV:SES-UKRV43EGJUB26P3CGAFVDEJJOS:000006",
+          "EV:SES-UKRV43EGJUB26P3CGAFVDEJJOS:000007"
+        ],
+        "text": "On the financials page, several visits show a long wait followed by the visit ending with the person leaving."
+      }
+    ],
+    "dismissed": [
+      {
+        "cluster_id": "CL-financials-unknown-S02",
+        "reason": "Each visit shows a lone click on an enabled statement tab with no repeated attempts; this looks like ordinary tab use."
+      }
+    ],
+    "issues": [
+      {
+        "claim_ids": [
+          "C1",
+          "C2"
+        ],
+        "cluster_ids": [
+          "CL-home-unknown-S01",
+          "CL-home-unknown-S02"
+        ],
+        "harmless_explanations": [
+          "Visitors may click the banner several times to dismiss or expand it as intended."
+        ],
+        "page_id": "home",
+        "title": "Repeated clicks on the home notice banner",
+        "why_flagged": "The same visits show repeated clicks on the notice banner element, flagged by both click rules."
+      },
+      {
+        "claim_ids": [
+          "C3",
+          "C4"
+        ],
+        "cluster_ids": [
+          "CL-home-unknown-S03",
+          "CL-home-unknown-S04"
+        ],
+        "harmless_explanations": [
+          "Visitors may be looking up several different items on purpose."
+        ],
+        "page_id": "home",
+        "title": "Series of searches from the home page",
+        "why_flagged": "The same visits submit a series of searches, each followed by a further flagged event."
+      },
+      {
+        "claim_ids": [
+          "C5"
+        ],
+        "cluster_ids": [
+          "CL-financials-unknown-S10"
+        ],
+        "page_id": "financials",
+        "title": "Failed exports on the financials page",
+        "why_flagged": "Export requests and download results fail repeatedly in the same visits."
+      },
+      {
+        "claim_ids": [
+          "C6"
+        ],
+        "cluster_ids": [
+          "CL-financials-unknown-S12"
+        ],
+        "page_id": "financials",
+        "title": "Filter state lost on the financials page",
+        "why_flagged": "Chosen filters are lost during several visits; the rule is marked as a direct symptom."
+      },
+      {
+        "claim_ids": [
+          "C7"
+        ],
+        "cluster_ids": [
+          "CL-financials-unknown-S08"
+        ],
+        "harmless_explanations": [
+          "Visitors may have finished reading and left on purpose."
+        ],
+        "page_id": "financials",
+        "title": "Long wait then exit on the financials page",
+        "why_flagged": "Several visits end with the person leaving after a long wait on the page."
+      }
+    ],
+    "limitations": [
+      "Session timelines were not fetched, so what happened between flagged events is not shown.",
+      "Rule descriptions are not in the evidence; issue wording stays close to the hit details."
+    ],
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "schema_version": "1.0"
+  },
+  "output_sha256": "9a5c1126c61539eefbae2b202473cf0d095b0ecc8a2319c0b76c71f324074b52",
+  "preimage": {
+    "agent_id": "agent-1-behaviour-detection",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "1fc1a87515df241625f98bd998162bd6374bc39c842c65725a9d207c8f96c826",
+    "key_version": 1,
+    "output_schema_sha256": "99b780b2b37ffb31e9ebb335d3a56377f479140ae4a96928134c4422f55e6a43",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "detection",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "cluster_ids": [
+        "CL-financials-unknown-S02",
+        "CL-financials-unknown-S08",
+        "CL-financials-unknown-S10",
+        "CL-financials-unknown-S12",
+        "CL-home-unknown-S01",
+        "CL-home-unknown-S02",
+        "CL-home-unknown-S03",
+        "CL-home-unknown-S04"
+      ],
+      "max_issues": 6,
+      "metric_ids": [
+        "MET-FORM-FIELD-ERRORS",
+        "MET-FORM-START-TO-SUBMIT-RATE",
+        "MET-FORM-STARTS",
+        "MET-FORM-SUBMIT-SUCCESS-RATE",
+        "MET-FORM-SUBMITS",
+        "MET-INT-CLICK-RESPONSE-RATE",
+        "MET-INT-CLICKS",
+        "MET-INT-DISABLED-CLICK-SHARE",
+        "MET-INT-FILTER-CHANGES",
+        "MET-INT-RESPONSE-DELAY-MS",
+        "MET-INT-TAB-CHANGES",
+        "MET-INT-UI-RESPONSES",
+        "MET-NAV-ENTRY-PAGES",
+        "MET-NAV-JOURNEYS",
+        "MET-NAV-PAGE-LOAD-MS",
+        "MET-NAV-PAGE-VIEWS",
+        "MET-NAV-TRANSITIONS",
+        "MET-OUT-DOWNLOAD-ATTEMPTS",
+        "MET-OUT-DOWNLOAD-RESULTS",
+        "MET-OUT-DOWNLOAD-SUCCESS-RATE",
+        "MET-OUT-END-REASONS",
+        "MET-OUT-HELP-OPENS",
+        "MET-OUT-SESSIONS-WITH-GOAL-ALERT-SAVED",
+        "MET-OUT-SESSIONS-WITH-GOAL-PERIOD-CHANGED",
+        "MET-OUT-SESSIONS-WITH-GOAL-PERIODS-COMPARED",
+        "MET-OUT-SESSIONS-WITH-GOAL-STATEMENT-OPENED",
+        "MET-SEARCH-LATENCY-MS",
+        "MET-SEARCH-QUERY-LENGTH",
+        "MET-SEARCH-RESULT-OPEN-RATE",
+        "MET-SEARCH-RESULT-OPENS",
+        "MET-SEARCH-RESULTS",
+        "MET-SEARCH-SUBMITS",
+        "MET-SEARCH-ZERO-RESULT-RATE",
+        "MET-TECH-CLIENT-ERRORS",
+        "MET-TECH-LAYOUT-SHIFT-SCORE",
+        "MET-TECH-LAYOUT-SHIFTS",
+        "MET-TECH-REQUEST-DURATION-MS",
+        "MET-TECH-REQUEST-FAILURE-RATE",
+        "MET-TECH-REQUESTS",
+        "MET-TECH-STATE-LOSS",
+        "MET-TECH-VIEWPORT-COVERS"
+      ],
+      "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS"
+    },
+    "view": "all_observed"
+  },
+  "requests": []
+}

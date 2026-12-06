@@ -1,0 +1,46 @@
+{
+  "executed_at": "2026-12-06 22:50-23:00 IST",
+  "revision": "cba7fb2",
+  "suites": [
+    {
+      "suite": "Python (pytest -W error, full suite incl. Chromium browser tests)",
+      "command": "python -m pytest -W error",
+      "result": "1981 passed, 1 failed, 0 skipped. The failure, test_ten_visits_behave_the_same, is a pre-existing intermittent race (request_end recorded before page_view on a fast load); it also failed 1 of 6 runs with the site source from before the T1-T4 changes, and passed 2 of 3 isolated reruns. Not fixed, not hidden."
+    },
+    {
+      "suite": "Frontend unit tests (vitest)",
+      "command": "npx vitest run",
+      "result": "258 passed (7 files)"
+    },
+    {
+      "suite": "Type check",
+      "command": "npx tsc --noEmit",
+      "result": "exit 0"
+    },
+    {
+      "suite": "Production build",
+      "command": "npm run build",
+      "result": "built; 304.5 kB JS, 6.0 kB CSS"
+    },
+    {
+      "suite": "Release 1.1 browser tests (T1-T4)",
+      "command": "pytest tests/test_site_demo_v2.py",
+      "result": "16 passed (5 new for T1, T2, T4)"
+    },
+    {
+      "suite": "Agent store integrity",
+      "command": "python -m backend.precomputed verify (v1-v4)",
+      "result": "all four store versions intact"
+    },
+    {
+      "suite": "Preserved historical artefacts",
+      "command": "sha256sum -c preserved_artifacts_sha256.txt",
+      "result": "152 of 152 unchanged"
+    },
+    {
+      "suite": "Decision log",
+      "command": "review.read_log() + independent chain recomputation",
+      "result": "13 entries, chain intact, T1-T4 only"
+    }
+  ]
+}

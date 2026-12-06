@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # requirements.lock was produced on Windows and pins Windows-only packages.
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install Python packages
+        run: python -m pip install -r requirements.lock
+
+      - name: Install Chromium for the browser tests
+        run: python -m playwright install chromium
+
+      - name: Install site packages
+        working-directory: frontend/site
+        run: npm ci
+
+      - name: Site type check, tests and build
+        working-directory: frontend/site
+        run: |
+          npm run typecheck
+          npm test
+          npm run build
+
+      - name: Python tests (warnings are errors)
+        run: python -m pytest -W error -rs
+
+      - name: Stored demo outputs are intact
+        run: python -m backend.precomputed verify --run RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V --view all_observed --pack demo/evidence/RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V-20261205T113204Z.json

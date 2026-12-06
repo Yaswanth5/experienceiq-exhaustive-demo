@@ -1,0 +1,1000 @@
+{
+  "calls_used": 0,
+  "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "generated_at": "2026-12-05T20:31:14Z",
+  "generator": {
+    "claude_code_version": "2.1.337 (Claude Code)",
+    "model_id": "claude-opus-5-5",
+    "model_id_source": "operator",
+    "tool": "interactive Claude Code"
+  },
+  "key": "0f4be41a79e6e6a5f2b4b24e7b7286eae5f1a4d4e6410d10ab133e41364ca77c",
+  "output": {
+    "claims": [
+      {
+        "claim_id": "C1",
+        "evidence_ids": [
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000008",
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000009",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000007",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000008",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000008",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000009",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000007",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000008",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000005",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000006",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000007",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000008"
+        ],
+        "metric_refs": [],
+        "text": "In each served primary session, a click on an enabled balance sheet or cash flow tab on the financials page was flagged, and the recorded tab change and content-change response that followed cited a later click on the same tab rather than the flagged click."
+      },
+      {
+        "claim_id": "C2",
+        "evidence_ids": [
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000011",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000009",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000011",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000009",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000012",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000009",
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000010",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000008",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000008"
+        ],
+        "metric_refs": [],
+        "text": "Every served primary and contrast journey recorded a statement-opened goal event on the targeted tab, so the served journeys reached a visible goal despite the flagged clicks."
+      },
+      {
+        "claim_id": "C3",
+        "evidence_ids": [
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000007",
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000008",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000006",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000007",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000006",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000007"
+        ],
+        "metric_refs": [],
+        "text": "In the served contrast sessions, a click on the enabled cash flow tab was directly followed by a tab change and a content-change response citing that same click."
+      },
+      {
+        "claim_id": "C4",
+        "evidence_ids": [
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005"
+        ],
+        "metric_refs": [],
+        "text": "All served contrast clicks target the cash flow tab; no contrast for the balance sheet tab was served."
+      },
+      {
+        "claim_id": "C6",
+        "evidence_ids": [
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000004",
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000004",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000002",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000002",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000002",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000002",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005",
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000004",
+          "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000002",
+          "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000002",
+          "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005"
+        ],
+        "metric_refs": [],
+        "text": "In each served primary and contrast session, the targeted tab click followed a financials page view; the served timelines do not show whether the tab control was ready at the time of the click."
+      },
+      {
+        "claim_id": "C7",
+        "evidence_ids": [
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+          "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000007",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+          "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000006",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+          "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000007",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+          "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000006",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+          "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000004",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005",
+          "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000006"
+        ],
+        "metric_refs": [],
+        "text": "In each served primary session, the flagged click was followed by a later click on the same tab; the served evidence does not show whether this repeated click was part of the scripted journey design."
+      }
+    ],
+    "limitations": [
+      "All supporting hypotheses have low confidence and none is supported; each recommendation is only as strong as the hypothesis it depends on and remains a proposal for human review.",
+      "The served sessions are scripted, so the evidence describes scripted behaviour only and not real visitors, and every served journey reached a visible goal.",
+      "No metrics were fetched; the available view-wide metrics would describe the whole view rather than the flagged clicks, so no quantitative baseline or expected impact is stated.",
+      "The served timelines are selected evidence only; the complete stored event history, the detection rule definition, the tracker capture scope, readiness and request timing, client error records and journey design records for the flagged clicks were not served, so the cause of the flag is not established.",
+      "No balance sheet contrast was served; all served contrast clicks target the cash flow tab.",
+      "Impact and effort levels are uncalibrated judgements, and the component involved remains unknown."
+    ],
+    "recommendations": [
+      {
+        "change": "Proposed: retrieve the detection rule definition and the tracker's capture scope for the financials page tabs, and review the complete stored event history for the flagged sessions, to determine whether any response kind was recorded or excluded for the flagged clicks. Adjust the rule or instrumentation only if a reviewer establishes a gap.",
+        "claim_ids": [
+          "C1",
+          "C3"
+        ],
+        "depends_on_hypothesis": "HYP-003",
+        "effort_level": 2,
+        "hypothesis_status": "inconclusive",
+        "impact_level": 2,
+        "problem": "The flagged balance sheet and cash flow tab clicks may have received a response that the tracker did not capture or the rule does not count. Without the rule definition and capture scope, the flag cannot be read as an unanswered click, and any interface change could target a measurement artefact.",
+        "risks": [
+          "The review may find the rule and capture scope are complete, leaving the flag unexplained and the other hypotheses still open.",
+          "Changing the rule to suppress these flags could hide a genuine unanswered-click problem if the tab control does fail to act."
+        ],
+        "success_measure": "A reviewer can state, from the rule definition, capture scope and complete event history, whether any response to the flagged clicks was recorded or excluded, and whether the flag still applies under the reviewed rule.",
+        "test_plan": "Collect the rule definition, capture scope and full stored events for the flagged primary sessions; compare them with the contrast sessions where the click was answered directly; record whether the flagged clicks have any captured response; have a person review the findings before any rule or instrumentation edit.",
+        "title": "Review the detection rule and tracker capture scope for financial statement tab clicks before any interface change"
+      },
+      {
+        "change": "Proposed: obtain the journey design records for the primary and contrast sessions and check whether a repeated click on the target tab was specified, and whether the primary and contrast sessions share the same journey design and conditions.",
+        "claim_ids": [
+          "C2",
+          "C7",
+          "C4"
+        ],
+        "depends_on_hypothesis": "HYP-002",
+        "effort_level": 1,
+        "hypothesis_status": "hypothesis",
+        "impact_level": 2,
+        "problem": "The flagged click and the later click on the same tab may reflect how the scripted journeys were written rather than any difficulty with the page or fault in the tab control. The served evidence does not show how the journeys were produced.",
+        "risks": [
+          "Even if the script specified a repeated click, it would still need to explain why the recorded tab change followed only the later click, so a script finding alone may not close the issue.",
+          "Design records may be incomplete or unavailable, leaving this explanation open."
+        ],
+        "success_measure": "A reviewer can state whether the journey design for the flagged sessions specified a repeated tab click and whether it differs from the contrast sessions' design.",
+        "test_plan": "Compare the journey design records against the served primary and contrast timelines; if a repeated click was scripted, rerun the scripted journey without the repeated click in a test environment and check whether the tab change cites the remaining click.",
+        "title": "Check whether the repeated tab click was specified by the scripted journey design"
+      },
+      {
+        "change": "Proposed, conditional on the reviews above: reproduce the flagged sequence on the financials page tabs in a test environment; if the tab does not act on the flagged click, adjust the tab control so that a click on an enabled tab produces the tab change and visible feedback, without specifying an implementation before the cause is established.",
+        "claim_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "depends_on_hypothesis": "HYP-001",
+        "effort_level": 3,
+        "hypothesis_status": "hypothesis",
+        "impact_level": 2,
+        "problem": "In the served primary sessions, the recorded tab change and content-change response cited only the later click on the same enabled tab, while contrast clicks on the cash flow tab were answered directly. The tab control may not have acted on the flagged click, but this is not shown to cause the flag and all journeys still reached a visible goal.",
+        "risks": [
+          "The hypothesis has low confidence; the change may address a behaviour that does not occur outside these scripted sessions.",
+          "Altering tab handling could introduce duplicate tab changes or content reloads when a visitor clicks the same tab again.",
+          "No balance sheet contrast was served, so the expected balance sheet behaviour is not established."
+        ],
+        "success_measure": "In a controlled reproduction, the tab change and content-change response cite the initial click on the target tab for the balance sheet tab and the cash flow tab, and the flagged pattern does not recur in comparable sessions after review.",
+        "test_plan": "Reproduce the primary session sequences in a test environment with full event capture; add a balance sheet contrast; compare which click the tab change cites before and after any proposed adjustment; have a person review results before any release decision.",
+        "title": "Test whether the balance sheet and cash flow tabs act on the flagged click in a controlled setting"
+      },
+      {
+        "change": "Proposed: capture readiness, request and script timing for financials page views alongside tab clicks; if tabs are shown as enabled before they can respond, consider deferring their enabled appearance or handling clicks received before readiness, subject to review.",
+        "claim_ids": [
+          "C6",
+          "C3",
+          "C4"
+        ],
+        "depends_on_hypothesis": "HYP-004",
+        "effort_level": 3,
+        "hypothesis_status": "hypothesis",
+        "impact_level": 2,
+        "problem": "The flagged clicks may have arrived before the tab control was ready after the financials page view, with the later click handled after it became ready. Contrast clicks at a comparable point were answered directly, which counts against this, and no readiness or timing evidence was served.",
+        "risks": [
+          "The contrast sessions suggest early clicks can be answered directly, so readiness may not be the cause and the change could add delay without benefit.",
+          "View-wide load or request metrics would describe the whole view, not these clicks, and could mislead if used as evidence for this hypothesis."
+        ],
+        "success_measure": "Per-click readiness timing shows whether flagged clicks occurred before the tab control was ready and whether directly answered contrast clicks occurred after it was ready.",
+        "test_plan": "Instrument readiness timing for the financials page tabs in a test environment; replay primary and contrast sequences aligned on entry page and click timing, including a balance sheet contrast; compare readiness state at each targeted click before proposing any interface change.",
+        "title": "Check tab control readiness relative to the financials page view"
+      }
+    ],
+    "run_id": "RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V",
+    "schema_version": "1.0"
+  },
+  "output_sha256": "91d938b56a059c60995b42ddc82b56a39b827d7426e65d25b5535bf321a2dc86",
+  "preimage": {
+    "agent_id": "agent-4-ux-recommendation",
+    "correction_codes": [
+      "invalid_output"
+    ],
+    "evidence_rules_version": 1,
+    "instruction_sha256": "def6c06bf65d308b42010d588055d140c33cf4afe43166035f4d74d9dce17a3a",
+    "key_version": 1,
+    "output_schema_sha256": "125e88549773cd66722e8d070a4f11e9f911574ee9eaa26e080ddbd21705d307",
+    "pack_sha256": "9bbf11fde3b4ecf4e99607780d39e64c2cc264f6dd9f6fa5701f405c1bb241c0",
+    "role": "recommendation",
+    "run_id": "RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V",
+    "task": {
+      "hypotheses": [
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "control_response",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7"
+            ],
+            "confidence": "low",
+            "missing_evidence": [
+              "The complete stored event history between each flagged click and the later click; the served timelines are selected evidence only.",
+              "The detection rule definition and any response or timing evidence tied to the flagged clicks.",
+              "A comparable contrast for the balance sheet tab; all served contrasts target the cash flow tab.",
+              "Client error or request records tied to the flagged clicks; the view-wide client error and click response metrics were not fetched and would describe the whole view, not these clicks."
+            ],
+            "opposing_evidence": [
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000008",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000007",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000007",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000011",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000013",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000011",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000013",
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000011",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000009"
+            ],
+            "statement": "The enabled balance sheet and cash flow tab controls may not have acted on the flagged clicks, with the recorded tab change following only the later click on the same tab. All journeys still reached a visible goal. The pattern alone does not show that this is the cause of the flag.",
+            "status": "hypothesis",
+            "supporting_evidence": [
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000008",
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000009",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000007",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000008",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000008",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000009",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000007",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000008",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000005",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000006",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000007",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000008"
+            ],
+            "would_disprove": "Stored records showing a tab change or a content-change response caused by a flagged click, or rule and tracker details showing that the tab responded to the flagged click and the rule did not count that response, would count strongly against this explanation."
+          },
+          "hypothesis_id": "HYP-001"
+        },
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "unknown",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C5",
+              "C6",
+              "C8"
+            ],
+            "confidence": "low",
+            "missing_evidence": [
+              "A description of how the primary and contrast sessions were produced, including whether they share a journey design.",
+              "Whether the contrast sessions differ from the primary sessions in conditions not visible in the served timelines."
+            ],
+            "opposing_evidence": [
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000008",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000007",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000008",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000007",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000005",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000007",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000006",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000006",
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000007"
+            ],
+            "statement": "The flagged click and the later click on the same tab may reflect the scripted journey design rather than difficulty with the page or a fault in the tab control. The served evidence does not show how the journeys were produced, so this remains open.",
+            "status": "hypothesis",
+            "supporting_evidence": [
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000007",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000006",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000007",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000006",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000004",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000006"
+            ],
+            "would_disprove": "Journey design records showing that no repeated tab click was specified for these sessions would count against this explanation. It would also need to account for the recorded tab change moving away from the initially active statement tab only after the later click."
+          },
+          "hypothesis_id": "HYP-002"
+        },
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "unknown",
+            "claim_ids": [
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "confidence": "low",
+            "missing_evidence": [
+              "The detection rule definition, including which response kinds it counts.",
+              "The tracker's capture scope for responses other than tab changes and content changes.",
+              "The stored events not included in the selected timelines, since the served sequence values show gaps elsewhere in these sessions."
+            ],
+            "opposing_evidence": [
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000008",
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000009",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000007",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000008",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000008",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000009",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000007",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000008",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000005",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000006",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000007",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000008"
+            ],
+            "statement": "The tabs may have responded to the flagged clicks in a way the tracker did not capture or the detection rule does not count, so the flag may not reflect an unanswered click.",
+            "status": "inconclusive",
+            "supporting_evidence": [
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005"
+            ],
+            "would_disprove": "A complete stored event record for these sessions, with the tracker's capture scope and the rule definition, showing no response of any kind to the flagged clicks would count against this explanation."
+          },
+          "hypothesis_id": "HYP-003"
+        },
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "performance",
+            "claim_ids": [
+              "C3",
+              "C5",
+              "C7",
+              "C9"
+            ],
+            "confidence": "low",
+            "missing_evidence": [
+              "Readiness, request or script timing tied to these financials page views; the view-wide page load and request duration metrics were not fetched and would describe the whole view, not these clicks.",
+              "A balance sheet contrast and contrasts aligned on entry page and timing."
+            ],
+            "opposing_evidence": [
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000004",
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+              "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000008",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000002",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+              "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000007",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000002",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005",
+              "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000007"
+            ],
+            "statement": "The flagged clicks may have arrived before the tab control was ready to respond after the financials page view, with the later click handled after it became ready. Contrast clicks at a comparable point were answered directly, which counts against this, although the contrasts were not selected as counterparts.",
+            "status": "hypothesis",
+            "supporting_evidence": [
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000004",
+              "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000004",
+              "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000002",
+              "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000002",
+              "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000002",
+              "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000002",
+              "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005"
+            ],
+            "would_disprove": "Evidence that the tab control was ready before the flagged clicks, such as stored readiness or request timing for these page views, or a comparable contrast with an equally early click that was not answered directly, would count against this explanation."
+          },
+          "hypothesis_id": "HYP-004"
+        }
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-financials-unknown-S02"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Possibility: the visitors are scripted, so the flagged tab interactions may reflect the scripted journey design rather than difficulty with the page.",
+          "Possibility: the tabs may have responded in a way the tracker did not capture or the rule does not count; the bundle holds no response or timing evidence for these hits."
+        ],
+        "issue_id": "ISS-001",
+        "page_id": "financials",
+        "severity": "low",
+        "severity_status": "complete",
+        "title": "Flagged interactions with financial statement tabs on the financials page (low severity, component unknown)",
+        "why_flagged": "The evidence bundle records a stored signal classification associated with enabled balance sheet and cash flow tab interactions on the financials page across separate scripted sessions. This is a low-severity candidate for human review. The rule definition and subsequent response behaviour are not available in this analysis, so the observation does not establish why the hits occurred, which component is involved, or that any visitor struggled."
+      },
+      "journeys": [
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006",
+            "claim_ids": [
+              "C1"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the balance sheet statement on the financials page, as suggested by the tab clicks and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "primary",
+            "session_id": "SES-AJLIHLPE6AVAOLOSDCFUB4RFTE",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000001",
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000002"
+                ],
+                "label": "Session starts with a home page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000003",
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000004",
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000005"
+                ],
+                "label": "Clicks the financials navigation link; financials page view and navigation response follow"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000006"
+                ],
+                "label": "Flagged click on the enabled balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000007",
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000008",
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000009"
+                ],
+                "label": "Later click on the same tab, then tab change to balance sheet and a content-change response citing the later click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000011"
+                ],
+                "label": "Statement-opened goal event on the balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AJLIHLPE6AVAOLOSDCFUB4RFTE:000012"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-001"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005",
+            "claim_ids": [
+              "C2"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the cash flow statement on the financials page, as suggested by the tab clicks and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "primary",
+            "session_id": "SES-AVLMSAJNTXPGI2LNIVKXXNE2OS",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000001",
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000002"
+                ],
+                "label": "Session starts with a financials page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000003",
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000004"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000005"
+                ],
+                "label": "Flagged click on the enabled cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000006",
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000007",
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000008"
+                ],
+                "label": "Later click on the same tab, then tab change to cash flow and a content-change response citing the later click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000009",
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000010"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-AVLMSAJNTXPGI2LNIVKXXNE2OS:000012"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-002"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006",
+            "claim_ids": [
+              "C3"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the cash flow statement on the financials page, as suggested by the tab clicks and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "primary",
+            "session_id": "SES-E2BNQVHDKNWYDKFPCE2ISIC4QB",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000001",
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000002"
+                ],
+                "label": "Session starts with a home page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000003",
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000004",
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000005"
+                ],
+                "label": "Clicks the financials navigation link; financials page view and navigation response follow"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000006"
+                ],
+                "label": "Flagged click on the enabled cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000007",
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000008",
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000009"
+                ],
+                "label": "Later click on the same tab, then tab change to cash flow and a content-change response citing the later click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000011"
+                ],
+                "label": "Statement-opened goal event on the cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-E2BNQVHDKNWYDKFPCE2ISIC4QB:000012"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-003"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005",
+            "claim_ids": [
+              "C4"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the balance sheet statement on the financials page, as suggested by the tab clicks and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "primary",
+            "session_id": "SES-JHTTCGX5HUR67X6NZDUOEJ7RN2",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000001",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000002"
+                ],
+                "label": "Session starts with a financials page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000003",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000004"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000005"
+                ],
+                "label": "Flagged click on the enabled balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000006",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000007",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000008"
+                ],
+                "label": "Later click on the same tab, then tab change to balance sheet and a content-change response citing the later click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000009",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000010"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000011",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000012",
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000013"
+                ],
+                "label": "Click on the initially active statement tab, then tab change back and a content-change response citing that click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000014"
+                ],
+                "label": "Statement-opened goal event on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-JHTTCGX5HUR67X6NZDUOEJ7RN2:000017"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-004"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003",
+            "claim_ids": [
+              "C5"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the balance sheet statement and change the reporting period on the financials page, as suggested by the clicks and goal events recorded",
+            "recovered": null,
+            "sample": "primary",
+            "session_id": "SES-NGNNKHUAPSOOFWKZPGNZUEOJH3",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000001",
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000002"
+                ],
+                "label": "Session starts with a financials page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000003"
+                ],
+                "label": "Flagged click on the enabled balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000004",
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000005",
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000006"
+                ],
+                "label": "Later click on the same tab, then tab change to balance sheet and a content-change response citing the later click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000007",
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000008",
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000009"
+                ],
+                "label": "Click on the quarterly period button, then a period filter change and a content-change response citing that click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000010"
+                ],
+                "label": "Period-changed goal event"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000012",
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000013"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-NGNNKHUAPSOOFWKZPGNZUEOJH3:000014"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-005"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005",
+            "claim_ids": [
+              "C6"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the balance sheet statement on the financials page, as suggested by the tab clicks and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "primary",
+            "session_id": "SES-TMRJJXPGHEHV53LG46YB3Q4AFY",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000001",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000002"
+                ],
+                "label": "Session starts with a financials page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000003",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000004"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000005"
+                ],
+                "label": "Flagged click on the enabled balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000006",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000007",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000008"
+                ],
+                "label": "Later click on the same tab, then tab change to balance sheet and a content-change response citing the later click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000009",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000010"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000011",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000012",
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000013"
+                ],
+                "label": "Click on the initially active statement tab, then tab change back and a content-change response citing that click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000014"
+                ],
+                "label": "Statement-opened goal event on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-TMRJJXPGHEHV53LG46YB3Q4AFY:000016"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-006"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": null,
+            "claim_ids": [
+              "C7"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the cash flow statement on the financials page, as suggested by the tab click and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "contrast",
+            "session_id": "SES-255LVZCTYCU77GMMQXC73D2NBS",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000001",
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000002"
+                ],
+                "label": "Session starts with a home page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000003",
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000004",
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000005"
+                ],
+                "label": "Clicks the financials navigation link; financials page view and navigation response follow"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000006",
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000007",
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000008"
+                ],
+                "label": "Click on the enabled cash flow tab, directly followed by a tab change and a content-change response citing that click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000010"
+                ],
+                "label": "Statement-opened goal event on the cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-255LVZCTYCU77GMMQXC73D2NBS:000011"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-007"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": null,
+            "claim_ids": [
+              "C8"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the cash flow statement on the financials page, as suggested by the tab click and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "contrast",
+            "session_id": "SES-4NIHP7YSATNF2MH4WLJN5LDXH3",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000001",
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000002"
+                ],
+                "label": "Session starts with a financials page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000003",
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000004"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000005",
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000006",
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000007"
+                ],
+                "label": "Click on the enabled cash flow tab, directly followed by a tab change and a content-change response citing that click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000008",
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000009"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-4NIHP7YSATNF2MH4WLJN5LDXH3:000011"
+                ],
+                "label": "Session ends with reason left"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-008"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": null,
+            "claim_ids": [
+              "C9"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View the cash flow statement on the financials page, as suggested by the tab click and a later statement-opened goal event on that tab",
+            "recovered": null,
+            "sample": "contrast",
+            "session_id": "SES-5HWRJTFTD23JC5GFQ4NGQGUILG",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000001",
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000002"
+                ],
+                "label": "Session starts with a financials page view"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000003",
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000004"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the initially active statement tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000005",
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000006",
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000007"
+                ],
+                "label": "Click on the enabled cash flow tab, directly followed by a tab change and a content-change response citing that click"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000008",
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000009"
+                ],
+                "label": "Statement-opened and periods-compared goal events on the cash flow tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-5HWRJTFTD23JC5GFQ4NGQGUILG:000011"
+                ],
+                "label": "Session ends with reason completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-009"
+        }
+      ],
+      "metric_ids": []
+    },
+    "view": "all_observed"
+  },
+  "requests": []
+}

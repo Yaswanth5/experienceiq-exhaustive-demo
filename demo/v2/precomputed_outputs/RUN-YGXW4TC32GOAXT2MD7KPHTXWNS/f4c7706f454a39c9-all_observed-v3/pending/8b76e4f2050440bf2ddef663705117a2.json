@@ -1,0 +1,98 @@
+{
+  "fixed_calls": [
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-7F3XUF4U64446NYH2G73OF7EGB",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-A5SMZIVFLQN2VAZV7ZJZBTEVUZ",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-NQTDRZGTF2CZOKLNHUUZUYMA3X",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-UKRV43EGJUB26P3CGAFVDEJJOS",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+      "tool": "get_session_timeline"
+    }
+  ],
+  "fixed_calls_used": 7,
+  "fixed_evidence_sha256": "96f86569d454de37e7f7ef824a58ee0c0de4dac156fac927a4262beda7d52c58",
+  "key": "8b76e4f2050440bf2ddef663705117a21b90a06733c08ea1a10e943ce6223fdf",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "journey",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "contrast_session_ids": [
+        "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "SES-3LKKR3JXLTSHFHN7FF27HFNCDD"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-financials-unknown-S08"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Users may have left after finding what they needed; the end reason alone does not show an unmet goal."
+        ],
+        "issue_id": "ISS-005",
+        "page_id": "financials",
+        "severity": "low",
+        "severity_status": "complete",
+        "title": "Long wait then exit on the financials page",
+        "why_flagged": "Sessions show a long wait on the financials page followed by the session ending with the user leaving."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-7F3XUF4U64446NYH2G73OF7EGB",
+        "SES-A5SMZIVFLQN2VAZV7ZJZBTEVUZ",
+        "SES-NQTDRZGTF2CZOKLNHUUZUYMA3X",
+        "SES-UKRV43EGJUB26P3CGAFVDEJJOS"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": null
+}

@@ -1,0 +1,84 @@
+{
+  "fixed_calls": [
+    {
+      "limit": 100,
+      "offset": 0,
+      "tool": "get_signal_clusters"
+    }
+  ],
+  "fixed_calls_used": 1,
+  "fixed_evidence_sha256": "7a85bb1427b67ccc2a3f0fc2ccda2e62082793c513a31deee00b3de9bfabf3ed",
+  "key": "233c9007f9e936191145f8e54a9e18655b608cd2b2ac99bbd9545ac0197c400b",
+  "preimage": {
+    "agent_id": "agent-1-behaviour-detection",
+    "correction_codes": [
+      "unsupported_number_format"
+    ],
+    "evidence_rules_version": 1,
+    "instruction_sha256": "1fc1a87515df241625f98bd998162bd6374bc39c842c65725a9d207c8f96c826",
+    "key_version": 1,
+    "output_schema_sha256": "99b780b2b37ffb31e9ebb335d3a56377f479140ae4a96928134c4422f55e6a43",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "detection",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "cluster_ids": [
+        "CL-financials-unknown-S02",
+        "CL-financials-unknown-S08",
+        "CL-financials-unknown-S10",
+        "CL-financials-unknown-S12",
+        "CL-home-unknown-S01",
+        "CL-home-unknown-S02",
+        "CL-home-unknown-S03",
+        "CL-home-unknown-S04"
+      ],
+      "max_issues": 6,
+      "metric_ids": [
+        "MET-FORM-FIELD-ERRORS",
+        "MET-FORM-START-TO-SUBMIT-RATE",
+        "MET-FORM-STARTS",
+        "MET-FORM-SUBMIT-SUCCESS-RATE",
+        "MET-FORM-SUBMITS",
+        "MET-INT-CLICK-RESPONSE-RATE",
+        "MET-INT-CLICKS",
+        "MET-INT-DISABLED-CLICK-SHARE",
+        "MET-INT-FILTER-CHANGES",
+        "MET-INT-RESPONSE-DELAY-MS",
+        "MET-INT-TAB-CHANGES",
+        "MET-INT-UI-RESPONSES",
+        "MET-NAV-ENTRY-PAGES",
+        "MET-NAV-JOURNEYS",
+        "MET-NAV-PAGE-LOAD-MS",
+        "MET-NAV-PAGE-VIEWS",
+        "MET-NAV-TRANSITIONS",
+        "MET-OUT-DOWNLOAD-ATTEMPTS",
+        "MET-OUT-DOWNLOAD-RESULTS",
+        "MET-OUT-DOWNLOAD-SUCCESS-RATE",
+        "MET-OUT-END-REASONS",
+        "MET-OUT-HELP-OPENS",
+        "MET-OUT-SESSIONS-WITH-GOAL-ALERT-SAVED",
+        "MET-OUT-SESSIONS-WITH-GOAL-PERIOD-CHANGED",
+        "MET-OUT-SESSIONS-WITH-GOAL-PERIODS-COMPARED",
+        "MET-OUT-SESSIONS-WITH-GOAL-STATEMENT-OPENED",
+        "MET-SEARCH-LATENCY-MS",
+        "MET-SEARCH-QUERY-LENGTH",
+        "MET-SEARCH-RESULT-OPEN-RATE",
+        "MET-SEARCH-RESULT-OPENS",
+        "MET-SEARCH-RESULTS",
+        "MET-SEARCH-SUBMITS",
+        "MET-SEARCH-ZERO-RESULT-RATE",
+        "MET-TECH-CLIENT-ERRORS",
+        "MET-TECH-LAYOUT-SHIFT-SCORE",
+        "MET-TECH-LAYOUT-SHIFTS",
+        "MET-TECH-REQUEST-DURATION-MS",
+        "MET-TECH-REQUEST-FAILURE-RATE",
+        "MET-TECH-REQUESTS",
+        "MET-TECH-STATE-LOSS",
+        "MET-TECH-VIEWPORT-COVERS"
+      ],
+      "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS"
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": "fedddb0da44447d931b57a3ffa020fefae320c5b55ca02866ce098b24d675017"
+}

@@ -1,0 +1,489 @@
+{
+  "fixed_calls": [],
+  "fixed_calls_used": 0,
+  "fixed_evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "key": "8076766427a21103ada971077af033748eaf0c15119163f0aca53349f57881d0",
+  "preimage": {
+    "agent_id": "agent-4-ux-recommendation",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "def6c06bf65d308b42010d588055d140c33cf4afe43166035f4d74d9dce17a3a",
+    "key_version": 1,
+    "output_schema_sha256": "125e88549773cd66722e8d070a4f11e9f911574ee9eaa26e080ddbd21705d307",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "recommendation",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "hypotheses": [
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "task_failure",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3"
+            ],
+            "confidence": "medium",
+            "missing_evidence": [
+              "Server-side logs or error details for the export route at the time of the failed requests.",
+              "Export request outcomes from other visits on the financials page, to see how often the route fails."
+            ],
+            "opposing_evidence": [],
+            "statement": "The export route intermittently returns a server error, so download attempts fail until a later attempt in the same visit receives a success status.",
+            "status": "supported",
+            "supporting_evidence": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000009",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000009",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000006",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000006",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000018",
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000019"
+            ],
+            "would_disprove": "Server logs for the export route showing no error responses at those times, or failed download results that occur while the export request ends with a success status."
+          },
+          "hypothesis_id": "HYP-009"
+        },
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "control_response",
+            "claim_ids": [
+              "C4"
+            ],
+            "confidence": "low",
+            "missing_evidence": [
+              "UI response or message events after the failed download results; the timelines hold selected evidence only, so their absence here says nothing."
+            ],
+            "opposing_evidence": [],
+            "statement": "After a failed export, the page may show no clear message, which could explain why visitors clicked the download button again in the same page load.",
+            "status": "hypothesis",
+            "supporting_evidence": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000012",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000012",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000010",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000010"
+            ],
+            "would_disprove": "Records of a visible error message or retry prompt shown after each failed download result."
+          },
+          "hypothesis_id": "HYP-010"
+        },
+        {
+          "component": "unknown",
+          "hypothesis": {
+            "cause_category": "performance",
+            "claim_ids": [
+              "C5"
+            ],
+            "confidence": "low",
+            "missing_evidence": [
+              "Client-side timeout settings and any timeout events for the export route."
+            ],
+            "opposing_evidence": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000009",
+              "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000009",
+              "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000006",
+              "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000006"
+            ],
+            "statement": "Slow export requests may time out and be reported as failures.",
+            "status": "weakened",
+            "supporting_evidence": [
+              "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010"
+            ],
+            "would_disprove": "The failed export requests already show short durations and an error status rather than a timeout, which runs against this idea."
+          },
+          "hypothesis_id": "HYP-011"
+        }
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-financials-unknown-S10"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [],
+        "issue_id": "ISS-003",
+        "page_id": "financials",
+        "severity": "low",
+        "severity_status": "complete",
+        "title": "Failed exports on the financials page",
+        "why_flagged": "Export requests and download results fail repeatedly in the same visits."
+      },
+      "journeys": [
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010",
+            "claim_ids": [
+              "C1"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "Download a CSV file from the financials page after viewing a statement.",
+            "recovered": true,
+            "sample": "primary",
+            "session_id": "SES-3MZSMCFBVNRDZHDTX5XVYUJZB4",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000001",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000002"
+                ],
+                "label": "Visit starts on the financials page and the page loads"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000005",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000006"
+                ],
+                "label": "Statement view and period view visible"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000007",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000008",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000009",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000010"
+                ],
+                "label": "Download clicked; request fails and download result is a failure"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000012",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000013",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000014",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000015"
+                ],
+                "label": "Download clicked again; request fails again"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000016",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000017",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000018",
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000019"
+                ],
+                "label": "Download clicked again; download result is a success"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3MZSMCFBVNRDZHDTX5XVYUJZB4:000020"
+                ],
+                "label": "Visit ends as completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-019"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010",
+            "claim_ids": [
+              "C2"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "Download a CSV file from the financials page after viewing a statement.",
+            "recovered": true,
+            "sample": "primary",
+            "session_id": "SES-LSAFYAQJ2LW7CDV35WZRDNURRD",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000001",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000002"
+                ],
+                "label": "Visit starts on the financials page and the page loads"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000005",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000006"
+                ],
+                "label": "Statement view and period view visible"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000007",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000008",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000009",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000010"
+                ],
+                "label": "Download clicked; request fails and download result is a failure"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000012",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000013",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000014",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000015"
+                ],
+                "label": "Download clicked again; request fails again"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000016",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000017",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000018",
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000019"
+                ],
+                "label": "Download clicked again; download result is a success"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-LSAFYAQJ2LW7CDV35WZRDNURRD:000020"
+                ],
+                "label": "Visit ends as completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-020"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007",
+            "claim_ids": [
+              "C3"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "Download a CSV file from the financials page.",
+            "recovered": true,
+            "sample": "primary",
+            "session_id": "SES-M7KSUXVA6VHUDA3TY4KTOYQC3I",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000001",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000002"
+                ],
+                "label": "Visit starts on the financials page and the page loads"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000004",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000005",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000006",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000007"
+                ],
+                "label": "Download clicked; request fails and download result is a failure"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000009"
+                ],
+                "label": "Statement view visible"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000010",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000011",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000012",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000013"
+                ],
+                "label": "Download clicked again; request fails again"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000014",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000015",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000016",
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000017"
+                ],
+                "label": "Download clicked again; download result is a success"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-M7KSUXVA6VHUDA3TY4KTOYQC3I:000018"
+                ],
+                "label": "Visit ends as completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-021"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007",
+            "claim_ids": [
+              "C4"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "Download a CSV file from the financials page.",
+            "recovered": true,
+            "sample": "primary",
+            "session_id": "SES-ROEGODFW747IVNRBZOQ35O6POU",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000001",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000002"
+                ],
+                "label": "Visit starts on the financials page and the page loads"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000004",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000005",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000006",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000007"
+                ],
+                "label": "Download clicked; request fails and download result is a failure"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000009"
+                ],
+                "label": "Statement view visible"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000010",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000011",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000012",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000013"
+                ],
+                "label": "Download clicked again; request fails again"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000014",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000015",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000016",
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000017"
+                ],
+                "label": "Download clicked again; download result is a success"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-ROEGODFW747IVNRBZOQ35O6POU:000018"
+                ],
+                "label": "Visit ends as completed"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-022"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": null,
+            "claim_ids": [
+              "C5"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View statements and change the period on the financials page.",
+            "recovered": null,
+            "sample": "contrast",
+            "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000005",
+                  "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000006"
+                ],
+                "label": "Statement view and period view visible"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000008"
+                ],
+                "label": "Tab change to the balance sheet tab"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000013",
+                  "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015"
+                ],
+                "label": "Period filter changed and period change visible"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-023"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": null,
+            "claim_ids": [
+              "C6"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "View several statements and change the period on the financials page.",
+            "recovered": null,
+            "sample": "contrast",
+            "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000005"
+                ],
+                "label": "Statement view visible"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000008",
+                  "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000013",
+                  "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000018"
+                ],
+                "label": "Tab changes across statement tabs"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024"
+                ],
+                "label": "Period change visible"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-024"
+        },
+        {
+          "journey": {
+            "breakpoint_evidence_id": null,
+            "claim_ids": [
+              "C7"
+            ],
+            "goal_certainty": "medium",
+            "inferred_goal": "Find a company via search and view its statement.",
+            "recovered": null,
+            "sample": "contrast",
+            "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+            "steps": [
+              {
+                "evidence_ids": [
+                  "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004"
+                ],
+                "label": "Search submitted on the home page"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+                  "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000010"
+                ],
+                "label": "Search result opened and the financials page loads"
+              },
+              {
+                "evidence_ids": [
+                  "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013"
+                ],
+                "label": "Statement view visible"
+              }
+            ],
+            "visible_outcome": "goal_visible"
+          },
+          "journey_id": "JRN-025"
+        }
+      ],
+      "metric_ids": []
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": null
+}

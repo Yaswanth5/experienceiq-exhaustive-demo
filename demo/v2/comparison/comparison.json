@@ -1,0 +1,177 @@
+{
+  "about": "Before/after comparison. Hidden data: never given to agents.",
+  "note": "Same plan, units and seeds in both runs. Results hold only for the modelled synthetic visitors, not real people.",
+  "before": {
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "label": "release-1.0",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92"
+  },
+  "after": {
+    "run_id": "RUN-5FOFQBPFX4UVD3PUW6F4DG6EA2",
+    "label": "release-1.1",
+    "pack_sha256": "0d2cb450c452bdfdd3e5774d469803bbb029d47686d886d4787f81fb69fc0936",
+    "improvements": [
+      "keep_selection",
+      "loading_feedback",
+      "name_search",
+      "notice_in_flow"
+    ]
+  },
+  "plan_sha256": "0f16e9a12634234046665dc93fd444bf978fd466ddb163ceffbc838e92d8b26a",
+  "valid_units_in_both": 70,
+  "rows": [
+    {
+      "problem": "P1 Slow statements, no loading feedback",
+      "code": "P1",
+      "improvement": "loading_feedback",
+      "rule": "S08",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "0/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "improved",
+      "why": "signal at most half as often, normal visits not worse, cause applied, goal not lower"
+    },
+    {
+      "problem": "P2 First tab click ignored",
+      "code": "P2",
+      "improvement": null,
+      "rule": "S02",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "4/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "persisted",
+      "why": "the signal fell by less than half"
+    },
+    {
+      "problem": "P3 Statement choices lost after visiting Support",
+      "code": "P3",
+      "improvement": "keep_selection",
+      "rule": "S12",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "improved",
+      "why": "signal at most half as often, normal visits not worse, cause applied, goal not lower"
+    },
+    {
+      "problem": "P4 Search by company name finds nothing",
+      "code": "P4",
+      "improvement": "name_search",
+      "rule": "S04",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "improved",
+      "why": "signal at most half as often, normal visits not worse, cause applied, goal not lower"
+    },
+    {
+      "problem": "P4 Search by company name finds nothing",
+      "code": "P4",
+      "improvement": "name_search",
+      "rule": "S03",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "improved",
+      "why": "signal at most half as often, normal visits not worse, cause applied, goal not lower"
+    },
+    {
+      "problem": "P5 Notice layer covers the main button on phones",
+      "code": "P5",
+      "improvement": "notice_in_flow",
+      "rule": "S02",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "improved",
+      "why": "signal at most half as often, normal visits not worse, cause applied, goal not lower"
+    },
+    {
+      "problem": "P5 Notice layer covers the main button on phones",
+      "code": "P5",
+      "improvement": "notice_in_flow",
+      "rule": "S01",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "0/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "improved",
+      "why": "signal at most half as often, normal visits not worse, cause applied, goal not lower"
+    },
+    {
+      "problem": "P6 CSV export fails silently",
+      "code": "P6",
+      "improvement": null,
+      "rule": "S10",
+      "pairs": 4,
+      "problem_before": "4/4",
+      "problem_after": "4/4",
+      "normal_before": "0/4",
+      "normal_after": "0/4",
+      "goal_before": "4/4",
+      "goal_after": "4/4",
+      "cause_applied_after": true,
+      "verdict": "persisted",
+      "why": "the signal fell by less than half"
+    }
+  ],
+  "regressions": {},
+  "data_quality": {
+    "before": {
+      "valid": 70,
+      "incomplete": 0,
+      "invalid": 0,
+      "no_events": 0
+    },
+    "after": {
+      "valid": 70,
+      "incomplete": 0,
+      "invalid": 0,
+      "no_events": 0
+    }
+  },
+  "end_reasons": {
+    "before": {
+      "completed": 62,
+      "left": 8
+    },
+    "after": {
+      "completed": 66,
+      "left": 4
+    }
+  }
+}

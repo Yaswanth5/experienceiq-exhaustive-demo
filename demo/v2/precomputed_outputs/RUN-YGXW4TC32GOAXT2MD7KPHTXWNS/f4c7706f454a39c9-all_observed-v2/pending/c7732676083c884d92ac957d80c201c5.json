@@ -1,0 +1,112 @@
+{
+  "fixed_calls": [
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-FT4RWWN3V2HO5GYTCNET25UHBH",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-IZKK7OXEJDC5KZBSS2CKL6AEZD",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-MNCX7LG67AMNRQKD72SYET5Q4H",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-UPF7IBLZMFUJLY65LEUT2S7J6A",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-VK2PI7G2LW6PZEFUPLCYBP52NX",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-XHJ2U4LIVE4V7CQWPKFQQPOTJB",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+      "tool": "get_session_timeline"
+    }
+  ],
+  "fixed_calls_used": 9,
+  "fixed_evidence_sha256": "e80f9744151e443cc6bedcdb2aade0e396ebca2ba0e36a264c23cce7e2543938",
+  "key": "c7732676083c884d92ac957d80c201c5f833855a6cb1aae554ea05c3da08e2d7",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "journey",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "contrast_session_ids": [
+        "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "SES-3LKKR3JXLTSHFHN7FF27HFNCDD"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-financials-unknown-S12"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Filters may have been reset by an intended action that the stored hits do not show."
+        ],
+        "issue_id": "ISS-004",
+        "page_id": "financials",
+        "severity": "low",
+        "severity_status": "complete",
+        "title": "Filter state lost on the financials page",
+        "why_flagged": "Each flagged session records a loss of filter state on the financials page, and the rule is marked as a direct symptom."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-FT4RWWN3V2HO5GYTCNET25UHBH",
+        "SES-IZKK7OXEJDC5KZBSS2CKL6AEZD",
+        "SES-MNCX7LG67AMNRQKD72SYET5Q4H",
+        "SES-UPF7IBLZMFUJLY65LEUT2S7J6A",
+        "SES-VK2PI7G2LW6PZEFUPLCYBP52NX",
+        "SES-XHJ2U4LIVE4V7CQWPKFQQPOTJB"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": null
+}

@@ -1,0 +1,285 @@
+{
+  "catalogue": "families",
+  "data_class": "simulated",
+  "version": 1,
+  "about": "Invented test catalogue for the fictional Veridane Markets site. Not research about real people.",
+  "families": [
+    {
+      "family_id": "J01",
+      "version": 1,
+      "name": "Quote lookup",
+      "goal": "Find a company's current price",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ]
+    },
+    {
+      "family_id": "J02",
+      "version": 1,
+      "name": "Company research",
+      "goal": "Learn about one company",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ]
+    },
+    {
+      "family_id": "J03",
+      "version": 1,
+      "name": "Financial statements",
+      "goal": "Read figures in a company's statements",
+      "pages": [
+        "home",
+        "financials"
+      ],
+      "controls": [
+        "nav.financials",
+        "fin.tab.income_statement",
+        "fin.tab.balance_sheet",
+        "fin.tab.cash_flow",
+        "fin.period.annual",
+        "fin.period.quarterly",
+        "fin.table"
+      ]
+    },
+    {
+      "family_id": "J04",
+      "version": 1,
+      "name": "Chart analysis",
+      "goal": "Study a price chart",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ]
+    },
+    {
+      "family_id": "J05",
+      "version": 1,
+      "name": "Stock screener",
+      "goal": "Find stocks that match chosen rules",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ]
+    },
+    {
+      "family_id": "J06",
+      "version": 1,
+      "name": "Watchlist",
+      "goal": "Keep a list of companies",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ]
+    },
+    {
+      "family_id": "J07",
+      "version": 1,
+      "name": "Price alert",
+      "goal": "Be told when a price moves",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ]
+    },
+    {
+      "family_id": "J08",
+      "version": 1,
+      "name": "Company comparison",
+      "goal": "Compare companies side by side",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ]
+    },
+    {
+      "family_id": "J09",
+      "version": 1,
+      "name": "News discovery",
+      "goal": "Follow market news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ]
+    },
+    {
+      "family_id": "J10",
+      "version": 1,
+      "name": "Event calendar",
+      "goal": "Find upcoming company events",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ]
+    },
+    {
+      "family_id": "J11",
+      "version": 1,
+      "name": "Dividend research",
+      "goal": "Understand dividend payments",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ]
+    },
+    {
+      "family_id": "J12",
+      "version": 1,
+      "name": "Registration",
+      "goal": "Create an account",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ]
+    },
+    {
+      "family_id": "J13",
+      "version": 1,
+      "name": "Market overview",
+      "goal": "See how the market is doing",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ]
+    },
+    {
+      "family_id": "J14",
+      "version": 1,
+      "name": "Data download",
+      "goal": "Save data to a file",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ]
+    },
+    {
+      "family_id": "J15",
+      "version": 1,
+      "name": "Learning",
+      "goal": "Learn investing terms",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ]
+    },
+    {
+      "family_id": "J16",
+      "version": 1,
+      "name": "Support",
+      "goal": "Get help with the site",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ]
+    }
+  ]
+}

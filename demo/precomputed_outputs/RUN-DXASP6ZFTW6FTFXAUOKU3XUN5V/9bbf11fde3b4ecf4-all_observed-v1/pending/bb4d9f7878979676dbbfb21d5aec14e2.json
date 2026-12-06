@@ -1,0 +1,75 @@
+{
+  "fixed_calls": [
+    {
+      "limit": 100,
+      "offset": 0,
+      "tool": "get_signal_clusters"
+    }
+  ],
+  "fixed_calls_used": 1,
+  "fixed_evidence_sha256": "24c9668125eb2224613eed4a9aae79b61339fa58eef819c358e701923aabd731",
+  "key": "bb4d9f7878979676dbbfb21d5aec14e23e3c72ecce13aeb0d739e25ac3a2cb64",
+  "preimage": {
+    "agent_id": "agent-1-behaviour-detection",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "1fc1a87515df241625f98bd998162bd6374bc39c842c65725a9d207c8f96c826",
+    "key_version": 1,
+    "output_schema_sha256": "99b780b2b37ffb31e9ebb335d3a56377f479140ae4a96928134c4422f55e6a43",
+    "pack_sha256": "9bbf11fde3b4ecf4e99607780d39e64c2cc264f6dd9f6fa5701f405c1bb241c0",
+    "role": "detection",
+    "run_id": "RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V",
+    "task": {
+      "cluster_ids": [
+        "CL-financials-unknown-S02"
+      ],
+      "max_issues": 12,
+      "metric_ids": [
+        "MET-FORM-FIELD-ERRORS",
+        "MET-FORM-START-TO-SUBMIT-RATE",
+        "MET-FORM-STARTS",
+        "MET-FORM-SUBMIT-SUCCESS-RATE",
+        "MET-FORM-SUBMITS",
+        "MET-INT-CLICK-RESPONSE-RATE",
+        "MET-INT-CLICKS",
+        "MET-INT-DISABLED-CLICK-SHARE",
+        "MET-INT-FILTER-CHANGES",
+        "MET-INT-RESPONSE-DELAY-MS",
+        "MET-INT-TAB-CHANGES",
+        "MET-INT-UI-RESPONSES",
+        "MET-NAV-ENTRY-PAGES",
+        "MET-NAV-JOURNEYS",
+        "MET-NAV-PAGE-LOAD-MS",
+        "MET-NAV-PAGE-VIEWS",
+        "MET-NAV-TRANSITIONS",
+        "MET-OUT-DOWNLOAD-ATTEMPTS",
+        "MET-OUT-DOWNLOAD-RESULTS",
+        "MET-OUT-DOWNLOAD-SUCCESS-RATE",
+        "MET-OUT-END-REASONS",
+        "MET-OUT-HELP-OPENS",
+        "MET-OUT-SESSIONS-WITH-GOAL-ALERT-SAVED",
+        "MET-OUT-SESSIONS-WITH-GOAL-PERIOD-CHANGED",
+        "MET-OUT-SESSIONS-WITH-GOAL-PERIODS-COMPARED",
+        "MET-OUT-SESSIONS-WITH-GOAL-STATEMENT-OPENED",
+        "MET-SEARCH-LATENCY-MS",
+        "MET-SEARCH-QUERY-LENGTH",
+        "MET-SEARCH-RESULT-OPEN-RATE",
+        "MET-SEARCH-RESULT-OPENS",
+        "MET-SEARCH-RESULTS",
+        "MET-SEARCH-SUBMITS",
+        "MET-SEARCH-ZERO-RESULT-RATE",
+        "MET-TECH-CLIENT-ERRORS",
+        "MET-TECH-LAYOUT-SHIFT-SCORE",
+        "MET-TECH-LAYOUT-SHIFTS",
+        "MET-TECH-REQUEST-DURATION-MS",
+        "MET-TECH-REQUEST-FAILURE-RATE",
+        "MET-TECH-REQUESTS",
+        "MET-TECH-STATE-LOSS",
+        "MET-TECH-VIEWPORT-COVERS"
+      ],
+      "run_id": "RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V"
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": null
+}

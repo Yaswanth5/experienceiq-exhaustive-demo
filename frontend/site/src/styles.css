@@ -1,0 +1,537 @@
+:root {
+  --ink: #1d2a26;
+  --paper: #fbf9f4;
+  --pine: #234b3f;
+  --line: #c9c3b4;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--pine);
+}
+
+:focus-visible {
+  outline: 3px solid #b4510d;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  padding: 0.5rem 1rem;
+  background: #ffffff;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.fiction-notice {
+  padding: 0.5rem 1rem;
+  background: var(--pine);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.nav-list {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  display: block;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.9rem;
+  border-bottom: 3px solid transparent;
+  text-decoration: none;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+.nav-list a[aria-current="page"] {
+  border-bottom-color: var(--pine);
+  font-weight: 700;
+}
+
+.menu-button {
+  display: none;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--pine);
+  border-radius: 0.375rem;
+  background: #ffffff;
+  color: var(--pine);
+  font: inherit;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+footer {
+  padding: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 47.99rem) {
+  .site-header nav {
+    display: contents;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .nav-list {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-list.is-open {
+    display: flex;
+  }
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.375rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.lead {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.section {
+  margin: 2.5rem 0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.ridge-art {
+  width: 100%;
+  height: auto;
+}
+
+.ridge-sun {
+  fill: #e3b04b;
+}
+
+.ridge-far {
+  fill: #8fb3a3;
+}
+
+.ridge-near {
+  fill: var(--pine);
+}
+
+.button-link {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border-radius: 0.375rem;
+  background: var(--pine);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.card p {
+  margin: 0.5rem 0 0;
+}
+
+.card-value {
+  font-weight: 600;
+}
+
+.definitions div {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.definitions dt,
+.facts dt {
+  font-weight: 600;
+}
+
+.definitions dd,
+.facts dd {
+  margin: 0;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.choices button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--pine);
+  border-radius: 0.375rem;
+  background: #ffffff;
+  color: var(--pine);
+  font: inherit;
+  cursor: pointer;
+}
+
+.choices button:hover {
+  text-decoration: underline;
+}
+
+.choices [aria-selected="true"],
+.choices [aria-pressed="true"] {
+  background: var(--pine);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* High-contrast mode removes background colours, so mark the choice another way too. */
+@media (forced-colors: active) {
+  .choices [aria-selected="true"],
+  .choices [aria-pressed="true"] {
+    border-width: 4px;
+  }
+}
+
+.synthetic-label {
+  margin: 1rem 0 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid #b4510d;
+  background: #fdf1e3;
+  font-weight: 600;
+}
+
+.empty {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: #ffffff;
+}
+
+.table-scroll {
+  position: relative; /* keeps its hidden text inside its own box */
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+}
+
+caption {
+  padding: 0.75rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  border-top: 1px solid var(--line);
+  text-align: right;
+}
+
+th:first-child {
+  text-align: left;
+}
+
+td {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+tbody th {
+  font-weight: 400;
+}
+
+.total th,
+.total td {
+  font-weight: 700;
+}
+
+/* Keeps the line name in view while the figures slide. */
+th:first-child {
+  position: sticky;
+  left: 0;
+  width: 10rem;
+  background: #ffffff;
+}
+
+.contents ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contents a,
+summary {
+  display: block;
+  min-height: 2.75rem;
+  padding: 0.6rem 0;
+}
+
+summary {
+  display: list-item;
+  list-style-position: inside;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+details {
+  border-bottom: 1px solid var(--line);
+}
+
+/* --- Demo V2: search, download, loading feedback and the test notice --- */
+
+.search label {
+  display: block;
+  font-weight: 600;
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.search input {
+  min-height: 2.75rem;
+  min-width: 14rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #6b665a;
+  border-radius: 0.25rem;
+  font: inherit;
+}
+
+.search button,
+.download button,
+.notice button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--pine);
+  border-radius: 0.25rem;
+  background: #ffffff;
+  color: var(--pine);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-results ol {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.search-results a {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.6rem 0;
+}
+
+.download {
+  margin-top: 1rem;
+}
+
+.download-message {
+  min-height: 1.5rem;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px dashed var(--line);
+}
+
+.spinner {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 3px solid var(--line);
+  border-top-color: var(--pine);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+
+/* Release 1.0: a tall fixed layer. Its clear upper part catches taps meant for the page. */
+.notice-layer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-end;
+  height: 70vh;
+}
+
+.notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-top: 3px solid #b4510d;
+  background: #fff4e5;
+}
+
+.notice p {
+  margin: 0;
+}
+
+.notice-in-flow {
+  margin: 1rem 0;
+  border: 1px solid #b4510d;
+  border-top-width: 3px;
+}
+
+/* Release 1.1, approved change T1: a retry after a failed load. */
+.retry {
+  margin-top: 0.5rem;
+  padding: 0.45rem 1rem;
+  border: 1px solid #234b3f;
+  border-radius: 6px;
+  background: #fff;
+  color: #234b3f;
+  font: inherit;
+  cursor: pointer;
+}
+.retry:focus-visible {
+  outline: 3px solid #d08a3a;
+  outline-offset: 2px;
+}

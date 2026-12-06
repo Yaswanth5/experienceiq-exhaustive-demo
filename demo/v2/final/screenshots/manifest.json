@@ -1,0 +1,73 @@
+{
+  "how": "Real screenshots of the local site (release 1.0 and release 1.1) and the review dashboard, for the report.",
+  "shots": [
+    {
+      "file": "site_10_home.png",
+      "about": "Release 1.0 home page, desktop."
+    },
+    {
+      "file": "site_10_search_name.png",
+      "about": "Release 1.0: a search by company name finds nothing (planted problem P4)."
+    },
+    {
+      "file": "site_10_financials.png",
+      "about": "Release 1.0 financials page with the statements loaded."
+    },
+    {
+      "file": "site_10_support.png",
+      "about": "Release 1.0 support page (help guide and glossary)."
+    },
+    {
+      "file": "site_10_mobile_notice.png",
+      "about": "Release 1.0 on a phone with the planted notice (P5): its clear layer lies over the main button."
+    },
+    {
+      "file": "site_11_t4_notice_in_flow.png",
+      "about": "Release 1.1, T4: the notice sits in the page flow with a Dismiss button; the main button is free."
+    },
+    {
+      "file": "site_11_t3_search_name.png",
+      "about": "Release 1.1, T3: the same kind of name search now finds the company."
+    },
+    {
+      "file": "site_11_t3_no_match.png",
+      "about": "Release 1.1, T3: a word from the middle of the name still finds nothing (no broad matching)."
+    },
+    {
+      "file": "site_11_t2_kept_choices.png",
+      "about": "Release 1.1, T2: after a visit to Support, Balance sheet and Quarterly are still chosen."
+    },
+    {
+      "file": "site_11_t1_loading.png",
+      "about": "Release 1.1, T1: a loading notice appears when the statements take longer than 300 ms (request held by a browser route)."
+    },
+    {
+      "file": "site_11_t1_retry.png",
+      "about": "Release 1.1, T1: after a failed load (a 503 served by a browser route) the page offers Try again."
+    },
+    {
+      "file": "board_overview.png",
+      "about": "Dashboard overview: lifecycle and data-source badges."
+    },
+    {
+      "file": "board_recommendations.png",
+      "about": "Dashboard: ranked recommendations with hypothesis, evidence and decision."
+    },
+    {
+      "file": "board_review_log.png",
+      "about": "Dashboard: the hash-chained decision log, verified."
+    },
+    {
+      "file": "board_improvements.png",
+      "about": "Dashboard: the four prepared changes approved by the reviewer."
+    },
+    {
+      "file": "board_comparison.png",
+      "about": "Dashboard: release 1.0 against release 1.1, visit by visit."
+    },
+    {
+      "file": "board_evaluation.png",
+      "about": "Dashboard: offline evaluation and limitations."
+    }
+  ]
+}

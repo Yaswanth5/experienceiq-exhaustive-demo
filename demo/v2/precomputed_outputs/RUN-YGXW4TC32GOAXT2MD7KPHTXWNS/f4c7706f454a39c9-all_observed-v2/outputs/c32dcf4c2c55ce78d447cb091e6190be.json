@@ -1,0 +1,617 @@
+{
+  "calls_used": 7,
+  "evidence_sha256": "16a5ffdab449f6e26e4007c7eeda2b022760473cbe55fd2f28b21ae810042637",
+  "generated_at": "2026-12-06T09:44:37Z",
+  "generator": {
+    "claude_code_version": "2.1.337 (Claude Code)",
+    "model_id": "claude-opus-5-5",
+    "model_id_source": "operator",
+    "tool": "interactive Claude Code"
+  },
+  "key": "c32dcf4c2c55ce78d447cb091e6190bed8ed0125cd92e9e9a4ba854758884fdd",
+  "output": {
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "claims": [
+      {
+        "claim_id": "C1",
+        "evidence_ids": [
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000003",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000004",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000005",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000006",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000007",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000010",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000012"
+        ],
+        "metric_refs": [],
+        "text": "In SES-FXXYYX32EYVHXM6V7KOYXXWRTG the session starts on home, a viewport_cover event records notice.banner covering the home.cta.financials target, then a cluster of clicks lands on notice.banner at the same coordinates, then a click on nav.financials is followed by a navigation ui_response, a financials page_view and a goal_visible event of type statement_opened."
+      },
+      {
+        "claim_id": "C2",
+        "evidence_ids": [
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000003",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000004",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000005",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000006",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000007",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000010",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000012"
+        ],
+        "metric_refs": [],
+        "text": "In SES-MAD3OBWB2C6K75LHIYH4TND6RJ the same order appears: a viewport_cover event records notice.banner covering home.cta.financials, a cluster of clicks lands on notice.banner, then a nav.financials click is followed by a navigation ui_response and a goal_visible event of type statement_opened."
+      },
+      {
+        "claim_id": "C3",
+        "evidence_ids": [
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000003",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000004",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000005",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000006",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000007",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000010",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000012"
+        ],
+        "metric_refs": [],
+        "text": "In SES-WFJXE27KFM5NDZMAJU7CKAKXJ4 a viewport_cover event records notice.banner covering home.cta.financials, a cluster of clicks lands on notice.banner, then a nav.financials click is followed by a navigation ui_response and a goal_visible event of type statement_opened."
+      },
+      {
+        "claim_id": "C4",
+        "evidence_ids": [
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000003",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000004",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000005",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000006",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000007",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000010",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000012"
+        ],
+        "metric_refs": [],
+        "text": "In SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL a viewport_cover event records notice.banner covering home.cta.financials, a cluster of clicks lands on notice.banner, then a nav.financials click is followed by a navigation ui_response and a goal_visible event of type statement_opened."
+      },
+      {
+        "claim_id": "C5",
+        "evidence_ids": [
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000006",
+          "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000010",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000006",
+          "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000010",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000006",
+          "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000010",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000006",
+          "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000010"
+        ],
+        "metric_refs": [],
+        "text": "Across all primary sessions the selected evidence holds no ui_response caused by the notice.banner clicks, while the later nav.financials click has a navigation ui_response. The timelines are selected evidence only, so this does not show that the banner gave no response; it only shows that a response is not among the stored cited events."
+      },
+      {
+        "claim_id": "C6",
+        "evidence_ids": [
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000001",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000003",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000007",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000011",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013"
+        ],
+        "metric_refs": [],
+        "text": "Contrast session SES-3LKKR3JXLTSHFHN7FF27HFNCDD also starts on home but its selected evidence shows a search submit, a search result open with a navigation ui_response, and a goal_visible event of type statement_opened; no viewport_cover or notice.banner click is among its stored cited events."
+      },
+      {
+        "claim_id": "C7",
+        "evidence_ids": [
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000001",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000005",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000006",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000007",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000009",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000012",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000014",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015"
+        ],
+        "metric_refs": [],
+        "text": "Contrast session SES-2DI3HVSEOQCRINAAXC7GW6BVNV starts on financials rather than home, shows goal_visible events for statement_opened and periods_compared, then tab and period clicks each followed by a content_change ui_response and further goal_visible events. It never passes through home in its selected evidence, so it is not a matched comparison for the banner."
+      },
+      {
+        "claim_id": "C8",
+        "evidence_ids": [
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000001",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000005",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000007",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000009",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000012",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000014",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000017",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000019",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000021",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000023",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024"
+        ],
+        "metric_refs": [],
+        "text": "Contrast session SES-2TIOUQHYBJPEOVRQFV2U642HMA starts on financials, shows goal_visible events, then switches between statement tabs and changes the period, with each click followed by a content_change ui_response and goal_visible events. It never passes through home in its selected evidence, so it is not a matched comparison for the banner."
+      }
+    ],
+    "counterexamples": [],
+    "journeys": [
+      {
+        "breakpoint_evidence_id": "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000006",
+        "claim_ids": [
+          "C1",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Reach the financials page and see a statement; the later goal_visible statement_opened event fits this, but the goal is inferred from events, not stated.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-FXXYYX32EYVHXM6V7KOYXXWRTG",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000001",
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000002"
+            ],
+            "label": "Session starts and home page view"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000003"
+            ],
+            "label": "Viewport cover: notice.banner covers home.cta.financials"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000004",
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000005",
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000006"
+            ],
+            "label": "Cluster of clicks on notice.banner at the same coordinates; no linked ui_response in selected evidence"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000007",
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000008",
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000009",
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000010"
+            ],
+            "label": "Click on nav.financials, request ends, financials page view and navigation ui_response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000012"
+            ],
+            "label": "Goal visible: statement_opened on the income statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-FXXYYX32EYVHXM6V7KOYXXWRTG:000013"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000006",
+        "claim_ids": [
+          "C2",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Reach the financials page and see a statement; the later goal_visible statement_opened event fits this, but the goal is inferred from events, not stated.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-MAD3OBWB2C6K75LHIYH4TND6RJ",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000001",
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000002"
+            ],
+            "label": "Session starts and home page view"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000003"
+            ],
+            "label": "Viewport cover: notice.banner covers home.cta.financials"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000004",
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000005",
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000006"
+            ],
+            "label": "Cluster of clicks on notice.banner at the same coordinates; no linked ui_response in selected evidence"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000007",
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000008",
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000009",
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000010"
+            ],
+            "label": "Click on nav.financials, request ends, financials page view and navigation ui_response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000012"
+            ],
+            "label": "Goal visible: statement_opened on the income statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-MAD3OBWB2C6K75LHIYH4TND6RJ:000013"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000006",
+        "claim_ids": [
+          "C3",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Reach the financials page and see a statement; the later goal_visible statement_opened event fits this, but the goal is inferred from events, not stated.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-WFJXE27KFM5NDZMAJU7CKAKXJ4",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000001",
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000002"
+            ],
+            "label": "Session starts and home page view"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000003"
+            ],
+            "label": "Viewport cover: notice.banner covers home.cta.financials"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000004",
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000005",
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000006"
+            ],
+            "label": "Cluster of clicks on notice.banner at the same coordinates; no linked ui_response in selected evidence"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000007",
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000008",
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000009",
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000010"
+            ],
+            "label": "Click on nav.financials, request ends, financials page view and navigation ui_response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000012"
+            ],
+            "label": "Goal visible: statement_opened on the income statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-WFJXE27KFM5NDZMAJU7CKAKXJ4:000013"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000006",
+        "claim_ids": [
+          "C4",
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Reach the financials page and see a statement; the later goal_visible statement_opened event fits this, but the goal is inferred from events, not stated.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000001",
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000002"
+            ],
+            "label": "Session starts and home page view"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000003"
+            ],
+            "label": "Viewport cover: notice.banner covers home.cta.financials"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000004",
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000005",
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000006"
+            ],
+            "label": "Cluster of clicks on notice.banner at the same coordinates; no linked ui_response in selected evidence"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000007",
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000008",
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000009",
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000010"
+            ],
+            "label": "Click on nav.financials, request ends, financials page view and navigation ui_response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000012"
+            ],
+            "label": "Goal visible: statement_opened on the income statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL:000013"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C6"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Reach a company's financials via home search and see a statement; inferred from the search, result open and later statement_opened event.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000001",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000002"
+            ],
+            "label": "Session starts and home page view"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000003",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000005",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000006"
+            ],
+            "label": "Search submit click, search result and ui_response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000007",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000009",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000010",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000011"
+            ],
+            "label": "Search result opened, request ends, financials page view and navigation ui_response"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013"
+            ],
+            "label": "Goal visible: statement_opened on the income statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000014"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C7"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Review statements on the financials page and change the period; inferred from tab and period clicks and goal_visible events.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000001",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000002",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000003",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000004"
+            ],
+            "label": "Session starts on financials, page view, request ends, layout shift"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000005",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000006"
+            ],
+            "label": "Goal visible: statement_opened and periods_compared"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000007",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000008",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000009",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000010",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000011"
+            ],
+            "label": "Balance sheet tab click, tab change, ui_response and goal_visible events"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000012",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000013",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000014",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015"
+            ],
+            "label": "Quarterly period click, filter change, ui_response and goal_visible period_changed"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000016"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C8"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Review several statements on the financials page and change the period; inferred from tab and period clicks and goal_visible events.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000001",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000002",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000003",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000004"
+            ],
+            "label": "Session starts on financials, page view, request ends, layout shift"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000005",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000006"
+            ],
+            "label": "Goal visible: statement_opened and periods_compared"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000007",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000008",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000009",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000010",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000011"
+            ],
+            "label": "Balance sheet tab click, tab change, ui_response and goal_visible events"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000012",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000013",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000014",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000015",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000016"
+            ],
+            "label": "Cash flow tab click, tab change, ui_response and goal_visible events"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000017",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000018",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000019",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000020"
+            ],
+            "label": "Income statement tab click, tab change, ui_response and goal_visible statement_opened"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000021",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000022",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000023",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024"
+            ],
+            "label": "Quarterly period click, filter change, ui_response and goal_visible period_changed"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000025"
+            ],
+            "label": "Session ends with reason completed"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      }
+    ],
+    "limitations": [
+      "Timelines are selected evidence only; the absence of a ui_response after the notice.banner clicks does not show that the banner gave no response.",
+      "The contrast sessions are unmatched: SES-2DI3HVSEOQCRINAAXC7GW6BVNV and SES-2TIOUQHYBJPEOVRQFV2U642HMA start on financials, and SES-3LKKR3JXLTSHFHN7FF27HFNCDD reaches financials by search, so no contrast session shows a home visit with the banner covering the call to action.",
+      "Inferred goals rest on goal_visible events and navigation targets, not on any stated intent.",
+      "The harmless explanation, clicking the banner while it animates or to dismiss it, cannot be ruled out from these events.",
+      "No metrics were fetched, so no counts or rates are stated."
+    ],
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "schema_version": "1.0",
+    "shared_pattern": "In every primary session the selected evidence shows the same order on home: notice.banner covers home.cta.financials, a cluster of clicks lands on notice.banner with no linked ui_response among the stored cited events, then a nav.financials click leads by navigation to financials and a statement_opened goal becomes visible. Whether the banner clicks reflect struggle or harmless dismissal attempts is not settled by these events."
+  },
+  "output_sha256": "a0ee0bc294a51ec67cd9c446e2294502fc1ff229708bf0aa88e1045ef7704043",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "journey",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "contrast_session_ids": [
+        "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "SES-3LKKR3JXLTSHFHN7FF27HFNCDD"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-home-unknown-S01",
+          "CL-home-unknown-S02"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Visitors may click the banner repeatedly while it animates or to dismiss it, without being blocked from a task."
+        ],
+        "issue_id": "ISS-001",
+        "page_id": "home",
+        "severity": "medium",
+        "severity_status": "partial",
+        "title": "Repeated clicks on the home notice banner",
+        "why_flagged": "The same sessions show repeated clicks on the notice.banner element plus click hits under a related rule on that element, a pattern consistent with struggle to get a response from it."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-FXXYYX32EYVHXM6V7KOYXXWRTG",
+        "SES-MAD3OBWB2C6K75LHIYH4TND6RJ",
+        "SES-WFJXE27KFM5NDZMAJU7CKAKXJ4",
+        "SES-ZHSKRPBYXHGK3BZUNVFHIRKJGL"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "requests": []
+}

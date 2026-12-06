@@ -1,0 +1,563 @@
+{
+  "about": "Coverage audit of demo V2. Synthetic visitors only; no claim of exhaustive real-world coverage.",
+  "plan": {
+    "version": "demo-v1",
+    "sha256": "0f16e9a12634234046665dc93fd444bf978fd466ddb163ceffbc838e92d8b26a",
+    "visits": 70,
+    "roles": {
+      "problem": 24,
+      "normal": 24,
+      "baseline": 10,
+      "lookalike": 12
+    },
+    "devices": {
+      "mobile": 39,
+      "desktop": 31
+    }
+  },
+  "counts": {
+    "planned": 6,
+    "not_observable": 10,
+    "implemented_tested": 18,
+    "implemented_not_tested": 2,
+    "not_supported": 4
+  },
+  "rows": [
+    {
+      "category": "Navigation",
+      "class": "Ignored navigation click",
+      "catalogue_status": "designed",
+      "coverage": "planned",
+      "inventory": [
+        "INV-02",
+        "INV-03",
+        "INV-04"
+      ],
+      "detection": "S02",
+      "note": "Same mechanism as P2/P5 (no response). Not planted separately to avoid duplicate scenarios."
+    },
+    {
+      "category": "Navigation",
+      "class": "Broken link or dead route",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-08"
+      ],
+      "detection": "none",
+      "note": "Unknown addresses record nothing (no page ID). Needs a 'not_found' page ID: schema change, deferred."
+    },
+    {
+      "category": "Navigation",
+      "class": "Unexpected redirect",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-09"
+      ],
+      "detection": "none",
+      "note": "Redirects cannot be told apart in events (deferred G4)."
+    },
+    {
+      "category": "Navigation",
+      "class": "Wrong destination, quick return",
+      "catalogue_status": "designed",
+      "coverage": "planned",
+      "inventory": [
+        "INV-02"
+      ],
+      "detection": "S05",
+      "note": "Was P8; excluded by decision to keep the demo smaller."
+    },
+    {
+      "category": "Navigation",
+      "class": "Back/forward and refresh problems",
+      "catalogue_status": "existing_gap",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-06",
+        "INV-07"
+      ],
+      "detection": "none",
+      "note": "No navigation-type field; state_loss is per page load. Deferred G4."
+    },
+    {
+      "category": "Navigation",
+      "class": "Lost context after navigation",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-18",
+        "INV-22"
+      ],
+      "detection": "S12",
+      "note": "A real release 1.0 behaviour: choices reset after leaving Financials."
+    },
+    {
+      "category": "Navigation",
+      "class": "Pogo-sticking between pages",
+      "catalogue_status": "designed",
+      "coverage": "planned",
+      "inventory": [
+        "INV-02",
+        "INV-03"
+      ],
+      "detection": "S06",
+      "note": "Not planted; normal journeys must not trigger it (checked)."
+    },
+    {
+      "category": "Clicks and controls",
+      "class": "Ignored click (control appears enabled but does nothing)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-17"
+      ],
+      "detection": "S02",
+      "note": "Existing F03 switch."
+    },
+    {
+      "category": "Clicks and controls",
+      "class": "Rage or repeated clicks",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-10",
+        "INV-16"
+      ],
+      "detection": "S01",
+      "note": "Three taps within 2 s on the covering layer."
+    },
+    {
+      "category": "Clicks and controls",
+      "class": "Re-click on the current choice (normal look-alike)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-17"
+      ],
+      "detection": "S02 (false-positive path)",
+      "note": "Shares a cluster with P2."
+    },
+    {
+      "category": "Clicks and controls",
+      "class": "Delayed response",
+      "catalogue_status": "designed",
+      "coverage": "planned",
+      "inventory": [
+        "INV-17",
+        "INV-18"
+      ],
+      "detection": "S08 (ui_response delay)",
+      "note": "The site's responses are immediate; delaying React updates would be artificial."
+    },
+    {
+      "category": "Clicks and controls",
+      "class": "Duplicate actions (double download)",
+      "catalogue_status": "designed",
+      "coverage": "implemented_not_tested",
+      "inventory": [
+        "INV-21"
+      ],
+      "detection": "none",
+      "note": "The download button ignores clicks while busy; no simulated visit double-clicks it and no rule detects duplicates."
+    },
+    {
+      "category": "Clicks and controls",
+      "class": "Misleading success feedback",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-21"
+      ],
+      "detection": "none",
+      "note": "Events cannot show whether a message was true."
+    },
+    {
+      "category": "Search",
+      "class": "No-result search for a valid company",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-12"
+      ],
+      "detection": "S04",
+      "note": "Release 1.0 matches the exact ticker only."
+    },
+    {
+      "category": "Search",
+      "class": "Repeated unsuccessful searches",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-12"
+      ],
+      "detection": "S03",
+      "note": "Three edited searches within 60 s, nothing opened."
+    },
+    {
+      "category": "Search",
+      "class": "Exploratory repeated searches (look-alike)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-12",
+        "INV-13"
+      ],
+      "detection": "none expected",
+      "note": "A result is opened between searches."
+    },
+    {
+      "category": "Search",
+      "class": "Search delay",
+      "catalogue_status": "not_applicable",
+      "coverage": "not_supported",
+      "inventory": [
+        "INV-12"
+      ],
+      "detection": "S08 (search_result latency)",
+      "note": "Search runs on the page with one company; there is no request to slow."
+    },
+    {
+      "category": "Search",
+      "class": "Irrelevant results",
+      "catalogue_status": "not_applicable",
+      "coverage": "not_supported",
+      "inventory": [
+        "INV-12"
+      ],
+      "detection": "none",
+      "note": "One fictional company: a result is either it or nothing."
+    },
+    {
+      "category": "Data and content",
+      "class": "Slow loading without feedback, abandonment",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-20"
+      ],
+      "detection": "S08",
+      "note": "6.5 s delay on the statements request (browser route)."
+    },
+    {
+      "category": "Data and content",
+      "class": "Failed request with error state",
+      "catalogue_status": "designed",
+      "coverage": "implemented_not_tested",
+      "inventory": [
+        "INV-20"
+      ],
+      "detection": "S10 (repeated), S11 (help after)",
+      "note": "The error state exists (release 1.0 message; release 1.1 retry) and is covered by browser tests, but no simulated visit receives a failed statements request."
+    },
+    {
+      "category": "Data and content",
+      "class": "Stale or inconsistent figures",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-14"
+      ],
+      "detection": "none",
+      "note": "Home and Financials read the same view; events cannot show inconsistency."
+    },
+    {
+      "category": "Data and content",
+      "class": "Missing figures (empty state)",
+      "catalogue_status": "existing_gap",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-19"
+      ],
+      "detection": "none",
+      "note": "'Not available' cells exist in the data; no event marks them."
+    },
+    {
+      "category": "State and journey",
+      "class": "Lost selections after navigation",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-17",
+        "INV-18"
+      ],
+      "detection": "S12",
+      "note": ""
+    },
+    {
+      "category": "State and journey",
+      "class": "State lost on reload",
+      "catalogue_status": "existing_gap",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-07"
+      ],
+      "detection": "none",
+      "note": "Not observable: the tracker compares choices within one page load only."
+    },
+    {
+      "category": "State and journey",
+      "class": "Abandonment after a failure",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-20"
+      ],
+      "detection": "S08 + session_end(left)",
+      "note": ""
+    },
+    {
+      "category": "State and journey",
+      "class": "Deliberate exploration (look-alike)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-17"
+      ],
+      "detection": "none expected",
+      "note": ""
+    },
+    {
+      "category": "State and journey",
+      "class": "Quick look then leave (look-alike)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-14"
+      ],
+      "detection": "none expected",
+      "note": ""
+    },
+    {
+      "category": "State and journey",
+      "class": "Long calm reading (look-alike)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-26"
+      ],
+      "detection": "none expected",
+      "note": ""
+    },
+    {
+      "category": "Downloads",
+      "class": "Silent failed download, repeated attempts",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-21"
+      ],
+      "detection": "S10",
+      "note": "Two 503 answers, then success."
+    },
+    {
+      "category": "Downloads",
+      "class": "Repeated successful downloads (look-alike)",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-21"
+      ],
+      "detection": "none expected",
+      "note": ""
+    },
+    {
+      "category": "Downloads",
+      "class": "Delayed download",
+      "catalogue_status": "designed",
+      "coverage": "planned",
+      "inventory": [
+        "INV-21"
+      ],
+      "detection": "S08 (request_end)",
+      "note": "Same mechanism as P1; not planted separately."
+    },
+    {
+      "category": "Forms and input",
+      "class": "Validation failures, lost input, repeated submission",
+      "catalogue_status": "not_applicable",
+      "coverage": "not_supported",
+      "inventory": [],
+      "detection": "S07 (exists in the analysis code)",
+      "note": "The site has no forms other than search, which has no validation."
+    },
+    {
+      "category": "Mobile and responsive",
+      "class": "Covered control / overlay catches taps",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-10",
+        "INV-16"
+      ],
+      "detection": "S02, S01; viewport_cover as context",
+      "note": ""
+    },
+    {
+      "category": "Mobile and responsive",
+      "class": "Clipped content, horizontal overflow, small targets",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-32"
+      ],
+      "detection": "none",
+      "note": "Checked by static browser tests; no event records clipping."
+    },
+    {
+      "category": "Keyboard and accessibility",
+      "class": "Focus visibility, focus order, keyboard traps",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-01",
+        "INV-30"
+      ],
+      "detection": "none",
+      "note": "No keyboard or focus telemetry; axe audits run in the browser tests instead."
+    },
+    {
+      "category": "Keyboard and accessibility",
+      "class": "Keyboard-only journeys",
+      "catalogue_status": "untestable",
+      "coverage": "not_observable",
+      "inventory": [
+        "INV-17"
+      ],
+      "detection": "none",
+      "note": "The simulated visitors do not use the keyboard; input mode is not recorded (deferred G3)."
+    },
+    {
+      "category": "Keyboard and accessibility",
+      "class": "Reduced-motion problems",
+      "catalogue_status": "not_applicable",
+      "coverage": "not_supported",
+      "inventory": [
+        "INV-31"
+      ],
+      "detection": "none",
+      "note": "The only animation (T1 spinner) stops under reduced motion."
+    },
+    {
+      "category": "Feedback and recovery",
+      "class": "No response after an action",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-21",
+        "INV-16"
+      ],
+      "detection": "S02 / S10",
+      "note": ""
+    },
+    {
+      "category": "Feedback and recovery",
+      "class": "Help sought after an error",
+      "catalogue_status": "designed",
+      "coverage": "planned",
+      "inventory": [
+        "INV-04"
+      ],
+      "detection": "S11",
+      "note": "Was P7; excluded by decision. Planted visitors do not go to Support after failures."
+    },
+    {
+      "category": "Feedback and recovery",
+      "class": "Recovery by another route",
+      "catalogue_status": "executed",
+      "coverage": "implemented_tested",
+      "inventory": [
+        "INV-05",
+        "INV-03"
+      ],
+      "detection": "journey evidence",
+      "note": "Visitors recover through the Menu."
+    }
+  ],
+  "problems": {
+    "P1": {
+      "name": "Slow statements, no loading feedback",
+      "page": "financials",
+      "rules": [
+        "S08"
+      ],
+      "cause": "statements request delayed 6.5 s (network route)",
+      "improvement": "loading_feedback"
+    },
+    "P2": {
+      "name": "First tab click ignored",
+      "page": "financials",
+      "rules": [
+        "S02"
+      ],
+      "cause": "first-click switch (existing F03 test switch)",
+      "improvement": null
+    },
+    "P3": {
+      "name": "Statement choices lost after visiting Support",
+      "page": "financials",
+      "rules": [
+        "S12"
+      ],
+      "cause": "journey: choose statement and period, visit Support, come back",
+      "improvement": "keep_selection"
+    },
+    "P4": {
+      "name": "Search by company name finds nothing",
+      "page": "home",
+      "rules": [
+        "S04",
+        "S03"
+      ],
+      "cause": "journey: visitor searches by company name",
+      "improvement": "name_search"
+    },
+    "P5": {
+      "name": "Notice layer covers the main button on phones",
+      "page": "home",
+      "rules": [
+        "S02",
+        "S01"
+      ],
+      "cause": "mobile notice switched on (automation-only switch)",
+      "improvement": "notice_in_flow"
+    },
+    "P6": {
+      "name": "CSV export fails silently",
+      "page": "financials",
+      "rules": [
+        "S10"
+      ],
+      "cause": "export request answers 503 twice (network route)",
+      "improvement": null
+    }
+  },
+  "lookalikes": {
+    "L1": {
+      "name": "Deliberate cycling through every statement",
+      "expect": "no rule fires"
+    },
+    "L2": {
+      "name": "Re-clicking the statement already shown",
+      "expect": "S02 fires (known false-positive path)"
+    },
+    "L3": {
+      "name": "Explorer: repeated ticker searches, each result opened",
+      "expect": "no rule fires"
+    },
+    "L4": {
+      "name": "Quick look at the Home figures, then leaves",
+      "expect": "no rule fires"
+    },
+    "L5": {
+      "name": "Long, calm read of Support",
+      "expect": "no rule fires"
+    },
+    "L6": {
+      "name": "Two successful downloads",
+      "expect": "no rule fires"
+    }
+  },
+  "inventory_items": 32
+}

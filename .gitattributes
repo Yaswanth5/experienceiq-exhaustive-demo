@@ -1,0 +1,7 @@
+# Keep LF line endings on every platform. Stored agent outputs are bound to the exact bytes of
+# the agent instructions, validators and stored records, so a CRLF checkout would break replay.
+* text=auto eol=lf
+
+*.sqlite binary
+*.png binary
+*.ico binary

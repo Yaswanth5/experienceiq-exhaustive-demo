@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "source": "veridane_tracker",
+  "pages": ["home", "financials", "support"],
+  "elements": [
+    "nav.home",
+    "nav.financials",
+    "nav.help",
+    "fin.tab.income_statement",
+    "fin.tab.balance_sheet",
+    "fin.tab.cash_flow",
+    "fin.period.annual",
+    "fin.period.quarterly",
+    "fin.table",
+    "home.cta.financials",
+    "home.search.submit",
+    "home.search.result",
+    "fin.download",
+    "notice.banner"
+  ],
+  "events": {
+    "session_start": { "entry_page": { "page": true } },
+    "session_end": {
+      "reason": { "words": ["completed", "left"] },
+      "dropped_count": { "whole": [0, 1000000] }
+    },
+    "page_view": {
+      "from_page": { "page": true, "empty": true },
+      "load_ms": { "number": [0, 86400000] }
+    },
+    "page_hidden": { "visible_ms": { "number": [0, 86400000] } },
+    "click": {
+      "x": { "number": [-100000, 1000000] },
+      "y": { "number": [-100000, 1000000] },
+      "target_kind": { "words": ["link", "button", "tab", "other"] },
+      "enabled": { "yes_no": true }
+    },
+    "ui_response": {
+      "cause_event_id": { "uuid": true },
+      "response_kind": { "words": ["content_change", "navigation"] },
+      "delay_ms": { "number": [0, 86400000] }
+    },
+    "scroll_sample": {
+      "from_y": { "number": [-100000, 1000000] },
+      "to_y": { "number": [-100000, 1000000] }
+    },
+    "filter_change": {
+      "filter_id": { "words": ["period"] },
+      "active_count": { "whole": [0, 1000000] }
+    },
+    "tab_change": {
+      "from_tab": { "words": ["income_statement", "balance_sheet", "cash_flow"] },
+      "to_tab": { "words": ["income_statement", "balance_sheet", "cash_flow"] }
+    },
+    "client_error": {
+      "error_code": { "words": ["script_error"] },
+      "component": { "words": ["app"] }
+    },
+    "layout_shift": {
+      "score": { "number": [0, 1000] },
+      "nearby_element": { "element": true, "empty": true }
+    },
+    "goal_visible": { "goal_type": { "words": ["statement_opened", "period_changed", "periods_compared"] } },
+    "help_open": { "source_page": { "page": true } },
+    "search_submit": {
+      "query_token": { "words": ["q_001", "q_002", "q_003", "q_004", "q_005", "q_006", "unlisted"] },
+      "query_length": { "whole": [0, 200] }
+    },
+    "search_result": {
+      "result_count": { "whole": [0, 1000000] },
+      "latency_ms": { "number": [0, 86400000] }
+    },
+    "result_open": {
+      "rank": { "whole": [1, 1000] },
+      "company_id": { "words": ["ZVQ7"] }
+    },
+    "request_end": {
+      "route_id": { "words": ["financials.get", "export.get"] },
+      "status": { "whole": [0, 599] },
+      "duration_ms": { "number": [0, 86400000] }
+    },
+    "download_attempt": { "file_kind": { "words": ["csv"] } },
+    "download_result": {
+      "result": { "words": ["success", "failure"] },
+      "error_code": { "words": ["request_failed"], "empty": true }
+    },
+    "viewport_cover": {
+      "cover_id": { "element": true },
+      "target_id": { "element": true },
+      "cover_ratio": { "number": [0, 1] }
+    },
+    "state_loss": {
+      "state_kind": { "words": ["filters"] },
+      "before_count": { "whole": [0, 1000000] },
+      "after_count": { "whole": [0, 1000000] }
+    }
+  }
+}

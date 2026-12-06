@@ -1,0 +1,54 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated application data
+data/events/
+data/sessions/
+data/answer_key/
+data/backups/
+# Hidden data: only the committed roles file is tracked; anything generated here is not.
+data/hidden/*
+!data/hidden/roles_v1.json
+output/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+coverage/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# SQLite side files
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal

@@ -1,0 +1,500 @@
+{
+  "about": "Offline evaluation against the hidden answer key. Agents never see this file.",
+  "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+  "label": "release-1.0",
+  "release": "1.0",
+  "improvements": [],
+  "plan_sha256": "0f16e9a12634234046665dc93fd444bf978fd466ddb163ceffbc838e92d8b26a",
+  "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+  "simulation": {
+    "problems": {
+      "P1": {
+        "name": "Slow statements, no loading feedback",
+        "page": "financials",
+        "expected_rules": [
+          "S08"
+        ],
+        "problem_sessions": 4,
+        "problem_sessions_with_rule": {
+          "S08": 4
+        },
+        "normal_sessions_with_rule": {
+          "S08": 0
+        },
+        "reproduced": true,
+        "clean_controls": true,
+        "other_rules_in_normal_sessions": [],
+        "goal_reached": {
+          "problem": 0,
+          "normal": 4
+        },
+        "devices": {
+          "desktop": 2,
+          "mobile": 2
+        }
+      },
+      "P2": {
+        "name": "First tab click ignored",
+        "page": "financials",
+        "expected_rules": [
+          "S02"
+        ],
+        "problem_sessions": 4,
+        "problem_sessions_with_rule": {
+          "S02": 4
+        },
+        "normal_sessions_with_rule": {
+          "S02": 0
+        },
+        "reproduced": true,
+        "clean_controls": true,
+        "other_rules_in_normal_sessions": [],
+        "goal_reached": {
+          "problem": 4,
+          "normal": 4
+        },
+        "devices": {
+          "mobile": 2,
+          "desktop": 2
+        }
+      },
+      "P3": {
+        "name": "Statement choices lost after visiting Support",
+        "page": "financials",
+        "expected_rules": [
+          "S12"
+        ],
+        "problem_sessions": 4,
+        "problem_sessions_with_rule": {
+          "S12": 4
+        },
+        "normal_sessions_with_rule": {
+          "S12": 0
+        },
+        "reproduced": true,
+        "clean_controls": true,
+        "other_rules_in_normal_sessions": [],
+        "goal_reached": {
+          "problem": 4,
+          "normal": 4
+        },
+        "devices": {
+          "desktop": 2,
+          "mobile": 2
+        }
+      },
+      "P4": {
+        "name": "Search by company name finds nothing",
+        "page": "home",
+        "expected_rules": [
+          "S04",
+          "S03"
+        ],
+        "problem_sessions": 4,
+        "problem_sessions_with_rule": {
+          "S04": 4,
+          "S03": 4
+        },
+        "normal_sessions_with_rule": {
+          "S04": 0,
+          "S03": 0
+        },
+        "reproduced": true,
+        "clean_controls": true,
+        "other_rules_in_normal_sessions": [],
+        "goal_reached": {
+          "problem": 4,
+          "normal": 4
+        },
+        "devices": {
+          "desktop": 2,
+          "mobile": 2
+        }
+      },
+      "P5": {
+        "name": "Notice layer covers the main button on phones",
+        "page": "home",
+        "expected_rules": [
+          "S02",
+          "S01"
+        ],
+        "problem_sessions": 4,
+        "problem_sessions_with_rule": {
+          "S02": 4,
+          "S01": 4
+        },
+        "normal_sessions_with_rule": {
+          "S02": 0,
+          "S01": 0
+        },
+        "reproduced": true,
+        "clean_controls": true,
+        "other_rules_in_normal_sessions": [],
+        "goal_reached": {
+          "problem": 4,
+          "normal": 4
+        },
+        "devices": {
+          "mobile": 4
+        }
+      },
+      "P6": {
+        "name": "CSV export fails silently",
+        "page": "financials",
+        "expected_rules": [
+          "S10"
+        ],
+        "problem_sessions": 4,
+        "problem_sessions_with_rule": {
+          "S10": 4
+        },
+        "normal_sessions_with_rule": {
+          "S10": 0
+        },
+        "reproduced": true,
+        "clean_controls": true,
+        "other_rules_in_normal_sessions": [],
+        "goal_reached": {
+          "problem": 4,
+          "normal": 4
+        },
+        "devices": {
+          "desktop": 2,
+          "mobile": 2
+        }
+      }
+    },
+    "lookalikes": {
+      "L1": {
+        "name": "Deliberate cycling through every statement",
+        "expected": "no rule fires",
+        "rules_fired": [],
+        "as_expected": true,
+        "by_session": {
+          "L1-desktop": [],
+          "L1-mobile": []
+        }
+      },
+      "L2": {
+        "name": "Re-clicking the statement already shown",
+        "expected": "S02 fires (known false-positive path)",
+        "rules_fired": [
+          "S02"
+        ],
+        "as_expected": true,
+        "by_session": {
+          "L2-desktop": [
+            "S02"
+          ],
+          "L2-mobile": [
+            "S02"
+          ]
+        }
+      },
+      "L3": {
+        "name": "Explorer: repeated ticker searches, each result opened",
+        "expected": "no rule fires",
+        "rules_fired": [
+          "S12"
+        ],
+        "as_expected": false,
+        "by_session": {
+          "L3-mobile": [
+            "S12"
+          ],
+          "L3-desktop": [
+            "S12"
+          ]
+        }
+      },
+      "L4": {
+        "name": "Quick look at the Home figures, then leaves",
+        "expected": "no rule fires",
+        "rules_fired": [],
+        "as_expected": true,
+        "by_session": {
+          "L4-mobile": [],
+          "L4-desktop": []
+        }
+      },
+      "L5": {
+        "name": "Long, calm read of Support",
+        "expected": "no rule fires",
+        "rules_fired": [],
+        "as_expected": true,
+        "by_session": {
+          "L5-desktop": [],
+          "L5-mobile": []
+        }
+      },
+      "L6": {
+        "name": "Two successful downloads",
+        "expected": "no rule fires",
+        "rules_fired": [],
+        "as_expected": true,
+        "by_session": {
+          "L6-mobile": [],
+          "L6-desktop": []
+        }
+      }
+    },
+    "baseline_rules_fired": {
+      "B-07": [],
+      "B-05": [],
+      "B-06": [],
+      "B-10": [],
+      "B-08": [],
+      "B-02": [],
+      "B-04": [],
+      "B-01": [],
+      "B-09": [],
+      "B-03": []
+    },
+    "baseline_clean": true
+  },
+  "rule_level_detection": {
+    "planted_patterns": {
+      "P1": "CL-financials-unknown-S08",
+      "P2": "CL-financials-unknown-S02",
+      "P3": "CL-financials-unknown-S12",
+      "P4": "CL-home-unknown-S04",
+      "P5": "CL-home-unknown-S02",
+      "P6": "CL-financials-unknown-S10"
+    },
+    "recall": 1.0,
+    "precision": 1.0,
+    "found": {
+      "P1": true,
+      "P2": true,
+      "P3": true,
+      "P4": true,
+      "P5": true,
+      "P6": true
+    },
+    "clusters_not_mainly_planted": []
+  },
+  "clusters": [
+    {
+      "cluster_id": "CL-financials-unknown-S02",
+      "session_count": 6,
+      "hits": 6,
+      "planted_problem_hits": 4,
+      "members": {
+        "P2:problem": 4,
+        "L2:lookalike": 2
+      },
+      "contaminated_by": [
+        "L2:lookalike"
+      ],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-financials-unknown-S08",
+      "session_count": 4,
+      "hits": 4,
+      "planted_problem_hits": 4,
+      "members": {
+        "P1:problem": 4
+      },
+      "contaminated_by": [],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-financials-unknown-S10",
+      "session_count": 4,
+      "hits": 8,
+      "planted_problem_hits": 8,
+      "members": {
+        "P6:problem": 8
+      },
+      "contaminated_by": [],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-financials-unknown-S12",
+      "session_count": 6,
+      "hits": 6,
+      "planted_problem_hits": 4,
+      "members": {
+        "P3:problem": 4,
+        "L3:lookalike": 2
+      },
+      "contaminated_by": [
+        "L3:lookalike"
+      ],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-home-unknown-S01",
+      "session_count": 4,
+      "hits": 4,
+      "planted_problem_hits": 4,
+      "members": {
+        "P5:problem": 4
+      },
+      "contaminated_by": [],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-home-unknown-S02",
+      "session_count": 4,
+      "hits": 8,
+      "planted_problem_hits": 8,
+      "members": {
+        "P5:problem": 8
+      },
+      "contaminated_by": [],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-home-unknown-S03",
+      "session_count": 4,
+      "hits": 4,
+      "planted_problem_hits": 4,
+      "members": {
+        "P4:problem": 4
+      },
+      "contaminated_by": [],
+      "mainly_planted": true
+    },
+    {
+      "cluster_id": "CL-home-unknown-S04",
+      "session_count": 4,
+      "hits": 12,
+      "planted_problem_hits": 12,
+      "members": {
+        "P4:problem": 12
+      },
+      "contaminated_by": [],
+      "mainly_planted": true
+    }
+  ],
+  "devices": {
+    "desktop": {
+      "P3:problem": 2,
+      "P1:normal": 2,
+      "P6:problem": 2,
+      "P4:problem": 2,
+      "P2:normal": 2,
+      "B:baseline": 5,
+      "L2:lookalike": 1,
+      "P2:problem": 2,
+      "P6:normal": 2,
+      "P1:problem": 2,
+      "P4:normal": 2,
+      "L5:lookalike": 1,
+      "L6:lookalike": 1,
+      "P3:normal": 2,
+      "L1:lookalike": 1,
+      "L4:lookalike": 1,
+      "L3:lookalike": 1
+    },
+    "mobile": {
+      "P2:problem": 2,
+      "P3:problem": 2,
+      "P5:problem": 4,
+      "B:baseline": 5,
+      "L4:lookalike": 1,
+      "P6:normal": 2,
+      "P4:normal": 2,
+      "L2:lookalike": 1,
+      "P2:normal": 2,
+      "P1:problem": 2,
+      "P4:problem": 2,
+      "L3:lookalike": 1,
+      "L6:lookalike": 1,
+      "P5:normal": 4,
+      "P1:normal": 2,
+      "L1:lookalike": 1,
+      "P3:normal": 2,
+      "P6:problem": 2,
+      "L5:lookalike": 1
+    }
+  },
+  "agent_level": {
+    "status": "scored",
+    "issues": [
+      {
+        "title": "Repeated clicks on the home notice banner",
+        "clusters": [
+          "CL-home-unknown-S01",
+          "CL-home-unknown-S02"
+        ],
+        "planted_problems": [
+          "P5"
+        ],
+        "contaminated_clusters": [],
+        "evidence_ids_cited": 48,
+        "recommendations": 3
+      },
+      {
+        "title": "Series of searches from the home page",
+        "clusters": [
+          "CL-home-unknown-S03",
+          "CL-home-unknown-S04"
+        ],
+        "planted_problems": [
+          "P4"
+        ],
+        "contaminated_clusters": [],
+        "evidence_ids_cited": 156,
+        "recommendations": 3
+      },
+      {
+        "title": "Failed exports on the financials page",
+        "clusters": [
+          "CL-financials-unknown-S10"
+        ],
+        "planted_problems": [
+          "P6"
+        ],
+        "contaminated_clusters": [],
+        "evidence_ids_cited": 80,
+        "recommendations": 2
+      },
+      {
+        "title": "Filter state lost on the financials page",
+        "clusters": [
+          "CL-financials-unknown-S12"
+        ],
+        "planted_problems": [
+          "P3"
+        ],
+        "contaminated_clusters": [
+          "CL-financials-unknown-S12"
+        ],
+        "evidence_ids_cited": 127,
+        "recommendations": 3
+      },
+      {
+        "title": "Long wait then exit on the financials page",
+        "clusters": [
+          "CL-financials-unknown-S08"
+        ],
+        "planted_problems": [
+          "P1"
+        ],
+        "contaminated_clusters": [],
+        "evidence_ids_cited": 64,
+        "recommendations": 2
+      }
+    ],
+    "planted_covered": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "planted_missed": [
+      "P2"
+    ],
+    "recall": 0.833,
+    "precision": 1.0,
+    "evidence_ids_cited": 475,
+    "evidence_ids_not_in_pack": 0,
+    "dismissed": 1,
+    "left_out": 0,
+    "note": "Issue-to-problem matching uses the cluster IDs each issue cites. Journey, root-cause and recommendation quality need a person's reading; see the review dashboard."
+  }
+}

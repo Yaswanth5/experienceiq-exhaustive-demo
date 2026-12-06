@@ -1,0 +1,8 @@
+{
+  "code": "invalid_output",
+  "independently_verified": false,
+  "key": "c32dcf4c2c55ce78d447cb091e6190bed8ed0125cd92e9e9a4ba854758884fdd",
+  "status": "rejected",
+  "validated_at": "2026-12-06T09:44:37Z",
+  "validator_sha256": "2e717c3bbc3cf2e12bf32b74a1ac1cf508492c6460c9bda7eedb754bb79e7b9f"
+}

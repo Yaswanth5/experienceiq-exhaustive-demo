@@ -1,0 +1,2833 @@
+{
+  "catalogue": "scenarios",
+  "data_class": "simulated",
+  "version": 1,
+  "about": "Invented test catalogue for the fictional Veridane Markets site. Not research about real people.",
+  "scenarios": [
+    {
+      "scenario_id": "J01-3C3M",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Use the header search on an inner page to find a company's price.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J01-4HT8",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Find a company's price after typing its ticker with a small mistake.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J01-B25T",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Pick the right company from two with similar tickers.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J01-DN7N",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Check today's price for one company.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J01-DZ45",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Look up a company's price by typing its ticker on the home page.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J01-HM5Z",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Read through the search suggestions slowly before choosing one.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J01-XK7Y",
+      "version": 1,
+      "family_id": "J01",
+      "goal": "Look up a company's price by typing its name on the home page.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "quote"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.suggestion",
+        "quote.price"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-9K38",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Read one company's summary.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-9TE6",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Find a company profile by its former name.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-AZT2",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Find a company profile by its full name.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-CBHR",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Find a company profile by its short brand name.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-T2UY",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Open several company profiles one after another.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-TUM3",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Search by ticker, then by name, for the same company.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J02-XT8B",
+      "version": 1,
+      "family_id": "J02",
+      "goal": "Find companies by describing their industry.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "search",
+        "company"
+      ],
+      "controls": [
+        "nav.search",
+        "search.box",
+        "search.result",
+        "company.summary"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J03-62DW",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Find the latest operating cash flow.",
+      "start_page": "financials",
+      "pages": [
+        "financials"
+      ],
+      "controls": [
+        "fin.tab.cash_flow",
+        "fin.table"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "choose_statement",
+          "statement": "cash_flow",
+          "input": "eligible"
+        },
+        {
+          "do": "find_figure",
+          "line": "operatingCash",
+          "period": "latest"
+        }
+      ]
+    },
+    {
+      "scenario_id": "J03-7E7B",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Find the closing cash for the latest year.",
+      "start_page": "financials",
+      "pages": [
+        "financials"
+      ],
+      "controls": [
+        "fin.tab.cash_flow",
+        "fin.table"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "choose_statement",
+          "statement": "cash_flow",
+          "input": "eligible"
+        },
+        {
+          "do": "find_figure",
+          "line": "closingCash",
+          "period": "latest"
+        }
+      ]
+    },
+    {
+      "scenario_id": "J03-CUBU",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Check total equity on the balance sheet, then return to the income statement for net income.",
+      "start_page": "financials",
+      "pages": [
+        "financials"
+      ],
+      "controls": [
+        "fin.tab.balance_sheet",
+        "fin.table",
+        "fin.tab.income_statement"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "choose_statement",
+          "statement": "balance_sheet",
+          "input": "eligible"
+        },
+        {
+          "do": "find_figure",
+          "line": "totalEquity",
+          "period": "latest"
+        },
+        {
+          "do": "choose_statement",
+          "statement": "income_statement",
+          "input": "eligible"
+        },
+        {
+          "do": "find_figure",
+          "line": "netIncome",
+          "period": "latest"
+        }
+      ]
+    },
+    {
+      "scenario_id": "J03-CWA7",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Look through all three statements, one after another.",
+      "start_page": "financials",
+      "pages": [
+        "financials"
+      ],
+      "controls": [
+        "fin.tab.balance_sheet",
+        "fin.tab.cash_flow",
+        "fin.tab.income_statement"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "choose_statement",
+          "statement": "balance_sheet",
+          "input": "eligible"
+        },
+        {
+          "do": "choose_statement",
+          "statement": "cash_flow",
+          "input": "eligible"
+        },
+        {
+          "do": "choose_statement",
+          "statement": "income_statement",
+          "input": "eligible"
+        }
+      ]
+    },
+    {
+      "scenario_id": "J03-GE8K",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Compare operating cash flow between the last two years.",
+      "start_page": "home",
+      "pages": [
+        "financials",
+        "home"
+      ],
+      "controls": [
+        "nav.financials",
+        "fin.tab.cash_flow",
+        "fin.table"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "go_to",
+          "page": "financials",
+          "via": "nav.financials"
+        },
+        {
+          "do": "choose_statement",
+          "statement": "cash_flow",
+          "input": "eligible"
+        },
+        {
+          "do": "compare_periods",
+          "line": "operatingCash",
+          "periods": [
+            "latest",
+            "previous"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "J03-QGWQ",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Show the balance sheet by quarter and find the latest quarter's cash.",
+      "start_page": "financials",
+      "pages": [
+        "financials"
+      ],
+      "controls": [
+        "fin.tab.balance_sheet",
+        "fin.period.quarterly",
+        "fin.table"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "choose_statement",
+          "statement": "balance_sheet",
+          "input": "eligible"
+        },
+        {
+          "do": "choose_period",
+          "period": "quarterly"
+        },
+        {
+          "do": "find_figure",
+          "line": "cash",
+          "period": "latest"
+        }
+      ]
+    },
+    {
+      "scenario_id": "J03-UMDG",
+      "version": 1,
+      "family_id": "J03",
+      "goal": "Find the latest total assets on the balance sheet.",
+      "start_page": "home",
+      "pages": [
+        "financials",
+        "home"
+      ],
+      "controls": [
+        "nav.financials",
+        "fin.tab.balance_sheet",
+        "fin.table"
+      ],
+      "status": "runnable",
+      "missing_pages": [],
+      "steps": [
+        {
+          "do": "go_to",
+          "page": "financials",
+          "via": "nav.financials"
+        },
+        {
+          "do": "choose_statement",
+          "statement": "balance_sheet",
+          "input": "eligible"
+        },
+        {
+          "do": "find_figure",
+          "line": "totalAssets",
+          "period": "latest"
+        }
+      ]
+    },
+    {
+      "scenario_id": "J04-4XM3",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Change the chart style.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J04-5YWV",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Show a price chart for chosen dates.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J04-KHRC",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Look at a company's one-day chart.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J04-NDKV",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Zoom in and out to explore a chart.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J04-QTNM",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Add a second company to a price chart.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J04-R8BR",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Find when a large price drop happened.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J04-TNAR",
+      "version": 1,
+      "family_id": "J04",
+      "goal": "Change a price chart from one day to one year.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "chart"
+      ],
+      "controls": [
+        "chart.range",
+        "chart.compare",
+        "chart.style",
+        "chart.dates",
+        "chart.zoom"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "chart",
+        "quote"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-4QCA",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Find stocks by dividend and price.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-7CDD",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Find stocks by sector and company size.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-9UT9",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Find stocks using five filters at once.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-E6ZV",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Find which stocks pass a strict set of filters.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-RN9B",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Try several filter combinations.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-T244",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Open a result, then go back to the list.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J05-W8RD",
+      "version": 1,
+      "family_id": "J05",
+      "goal": "Change a saved screen.",
+      "start_page": "screener",
+      "pages": [
+        "screener",
+        "company"
+      ],
+      "controls": [
+        "screener.filter",
+        "screener.result",
+        "screener.saved"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-52K7",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Sign in partway through adding a company.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-5GW9",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Add a company to a watchlist from its quote page while signed out.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-EHWM",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Add three companies to a watchlist.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-GY62",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Look at the watchlist options for a company.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-M9HA",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Create a named watchlist.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-U6YN",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Add a company to a watchlist from search results.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J06-WEV6",
+      "version": 1,
+      "family_id": "J06",
+      "goal": "Sort a watchlist and remove a company.",
+      "start_page": "quote",
+      "pages": [
+        "quote",
+        "search",
+        "watchlist",
+        "register"
+      ],
+      "controls": [
+        "watchlist.add",
+        "watchlist.name",
+        "watchlist.sort",
+        "watchlist.remove",
+        "account.sign_in"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "quote",
+        "register",
+        "search",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-2QYN",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Set an alert for when a price falls below a value.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-4XXY",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Set an alert for a percentage change.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-6KXG",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Change an existing alert.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-AQ9X",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Create an alert from a watchlist.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-HXWW",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Set an alert for when a price rises above a value.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-KH72",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Review the alert options for a company.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J07-XTBY",
+      "version": 1,
+      "family_id": "J07",
+      "goal": "Try several values in the alert form.",
+      "start_page": "alerts",
+      "pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "controls": [
+        "alert.type",
+        "alert.value",
+        "alert.save",
+        "alert.edit"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "quote",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-2WNM",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Remove a company from a comparison.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-5Y3H",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Compare five companies in the same industry.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-65NG",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Change the measures being compared.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-9TT2",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Compare two companies in the same industry.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-NW68",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Start a comparison from a company page.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-W8R6",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Compare companies from different sectors.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J08-WWTV",
+      "version": 1,
+      "family_id": "J08",
+      "goal": "Compare three companies in the same industry.",
+      "start_page": "compare",
+      "pages": [
+        "compare",
+        "company"
+      ],
+      "controls": [
+        "compare.add",
+        "compare.remove",
+        "compare.measure"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "compare"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-8GKM",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Read the headline of the latest story.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-9NDV",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Open the story list, then one article.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-ADQ3",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Filter stories by topic.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-QMHZ",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Read a story about one company.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-T5B8",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Skim many stories.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-W9KV",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Go from an article to the company it mentions.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J09-XKCD",
+      "version": 1,
+      "family_id": "J09",
+      "goal": "Read the full top story.",
+      "start_page": "news",
+      "pages": [
+        "news",
+        "company"
+      ],
+      "controls": [
+        "news.story",
+        "news.topic",
+        "news.list",
+        "news.next",
+        "news.company_link"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-5ADE",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "Go from a calendar entry to the company.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-6MXH",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "Look back over the past month.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-75CN",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "See upcoming new listings.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-E6A5",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "See today's earnings reports.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-YT4V",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "Filter the calendar by sector.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-ZDYN",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "Find one company's next report date.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J10-ZT9C",
+      "version": 1,
+      "family_id": "J10",
+      "goal": "See next week's earnings reports.",
+      "start_page": "calendar",
+      "pages": [
+        "calendar",
+        "company"
+      ],
+      "controls": [
+        "calendar.day",
+        "calendar.week",
+        "calendar.filter",
+        "calendar.event"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "calendar",
+        "company"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-AUDT",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Look at a company's dividend calendar.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-B4NW",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Find a company's next dividend payment.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-E8WG",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Open the definition of dividend yield.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-TNHQ",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Compare the dividend yields of two companies.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-TZBR",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Filter dividends by month.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-UUTV",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Find the highest dividend yields.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J11-UVYX",
+      "version": 1,
+      "family_id": "J11",
+      "goal": "Look at a company's dividend history.",
+      "start_page": "dividends",
+      "pages": [
+        "dividends",
+        "company",
+        "learn"
+      ],
+      "controls": [
+        "dividends.next",
+        "dividends.history",
+        "dividends.sort",
+        "dividends.calendar",
+        "dividends.filter",
+        "learn.term"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "dividends",
+        "learn"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-3WHN",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Create an account from the alerts page.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-5AKV",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Try to register with an address that already has an account.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-ECNT",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Create an account when the first password tried is too short.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-EWNZ",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Fill in the form carefully, correcting entries along the way.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-KW9V",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Read what an account offers before joining.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-Q2CA",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Create an account from the watchlist page.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J12-VNZE",
+      "version": 1,
+      "family_id": "J12",
+      "goal": "Create a simple account.",
+      "start_page": "register",
+      "pages": [
+        "register",
+        "watchlist",
+        "alerts"
+      ],
+      "controls": [
+        "register.field",
+        "register.submit",
+        "register.help"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "alerts",
+        "register",
+        "watchlist"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-3D9R",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "Compare two indexes.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-97KY",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "Check market hours.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-G4UY",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "Check the main index.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-H7DK",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "Read market news.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-HD9N",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "Look at the sector view.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-URGA",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "See the top movers.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J13-VCXK",
+      "version": 1,
+      "family_id": "J13",
+      "goal": "Go from an index to one company.",
+      "start_page": "market",
+      "pages": [
+        "market",
+        "company",
+        "news"
+      ],
+      "controls": [
+        "market.index",
+        "market.movers",
+        "market.sectors",
+        "market.hours",
+        "market.news"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "company",
+        "market",
+        "news"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-24TU",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Download the same price table twice.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-4DK7",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Download a financial table.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-8WRY",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Download one year of prices.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-D6KT",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Open the download options for a company.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-HGY2",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Download prices for chosen dates.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-KXKZ",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Download screener results.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J14-TQAH",
+      "version": 1,
+      "family_id": "J14",
+      "goal": "Download prices for two companies.",
+      "start_page": "download",
+      "pages": [
+        "download",
+        "quote",
+        "financials",
+        "screener"
+      ],
+      "controls": [
+        "download.range",
+        "download.dates",
+        "download.company",
+        "download.start"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "download",
+        "quote",
+        "screener"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-3BAQ",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Go from a guide to the screener.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-95A4",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Read the beginner guide.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-EAXM",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Look up a term using search.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-MZH4",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Open the printable guide.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-N2WZ",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Compare two terms.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-XTUZ",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Look up a term from a page that uses it.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J15-YDWN",
+      "version": 1,
+      "family_id": "J15",
+      "goal": "Go on to the next lesson.",
+      "start_page": "learn",
+      "pages": [
+        "learn",
+        "search",
+        "support",
+        "screener"
+      ],
+      "controls": [
+        "search.box",
+        "learn.term",
+        "learn.guide",
+        "learn.next",
+        "learn.print"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "learn",
+        "screener",
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-BEH2",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Get help with downloads.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-Q2G8",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Go back to the page visited before help.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-R3U5",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Report a concern about the data.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-RNZ9",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Search the help pages for an answer.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-VZCN",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Use the contact form.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-Y5NR",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Get help with signing in.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    },
+    {
+      "scenario_id": "J16-YQKR",
+      "version": 1,
+      "family_id": "J16",
+      "goal": "Browse help topics.",
+      "start_page": "home",
+      "pages": [
+        "home",
+        "support",
+        "search"
+      ],
+      "controls": [
+        "nav.help",
+        "support.search",
+        "support.topic",
+        "support.contact",
+        "support.back"
+      ],
+      "status": "needs_future_pages",
+      "missing_pages": [
+        "search"
+      ],
+      "steps": []
+    }
+  ]
+}

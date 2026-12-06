@@ -1,0 +1,10 @@
+{
+  "evidence_rules_version": 1,
+  "key_version": 1,
+  "max_issues": 6,
+  "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+  "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+  "store_format": 1,
+  "version": 4,
+  "view": "all_observed"
+}

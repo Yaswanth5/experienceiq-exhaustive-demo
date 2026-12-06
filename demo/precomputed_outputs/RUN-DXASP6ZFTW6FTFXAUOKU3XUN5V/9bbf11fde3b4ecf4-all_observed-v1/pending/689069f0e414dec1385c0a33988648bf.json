@@ -1,0 +1,115 @@
+{
+  "fixed_calls": [
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-AJLIHLPE6AVAOLOSDCFUB4RFTE",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-AVLMSAJNTXPGI2LNIVKXXNE2OS",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-E2BNQVHDKNWYDKFPCE2ISIC4QB",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-JHTTCGX5HUR67X6NZDUOEJ7RN2",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-NGNNKHUAPSOOFWKZPGNZUEOJH3",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-TMRJJXPGHEHV53LG46YB3Q4AFY",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-255LVZCTYCU77GMMQXC73D2NBS",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-4NIHP7YSATNF2MH4WLJN5LDXH3",
+      "tool": "get_session_timeline"
+    },
+    {
+      "limit": 100,
+      "offset": 0,
+      "session_id": "SES-5HWRJTFTD23JC5GFQ4NGQGUILG",
+      "tool": "get_session_timeline"
+    }
+  ],
+  "fixed_calls_used": 9,
+  "fixed_evidence_sha256": "81b54ae2662f3e74dc7df974842a2bdbffe9bb58b94161baf8034a5b0c912ed3",
+  "key": "689069f0e414dec1385c0a33988648bffbe1e5f01a1ed28df52504d0c33abdf0",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": [
+      "forbidden_content"
+    ],
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "9bbf11fde3b4ecf4e99607780d39e64c2cc264f6dd9f6fa5701f405c1bb241c0",
+    "role": "journey",
+    "run_id": "RUN-DXASP6ZFTW6FTFXAUOKU3XUN5V",
+    "task": {
+      "contrast_session_ids": [
+        "SES-255LVZCTYCU77GMMQXC73D2NBS",
+        "SES-4NIHP7YSATNF2MH4WLJN5LDXH3",
+        "SES-5HWRJTFTD23JC5GFQ4NGQGUILG"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-financials-unknown-S02"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Possibility: the visitors are scripted, so the flagged tab interactions may reflect the scripted journey design rather than difficulty with the page.",
+          "Possibility: the tabs may have responded in a way the tracker did not capture or the rule does not count; the bundle holds no response or timing evidence for these hits."
+        ],
+        "issue_id": "ISS-001",
+        "page_id": "financials",
+        "severity": "low",
+        "severity_status": "complete",
+        "title": "Flagged interactions with financial statement tabs on the financials page (low severity, component unknown)",
+        "why_flagged": "The evidence bundle records a stored signal classification associated with enabled balance sheet and cash flow tab interactions on the financials page across separate scripted sessions. This is a low-severity candidate for human review. The rule definition and subsequent response behaviour are not available in this analysis, so the observation does not establish why the hits occurred, which component is involved, or that any visitor struggled."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-AJLIHLPE6AVAOLOSDCFUB4RFTE",
+        "SES-AVLMSAJNTXPGI2LNIVKXXNE2OS",
+        "SES-E2BNQVHDKNWYDKFPCE2ISIC4QB",
+        "SES-JHTTCGX5HUR67X6NZDUOEJ7RN2",
+        "SES-NGNNKHUAPSOOFWKZPGNZUEOJH3",
+        "SES-TMRJJXPGHEHV53LG46YB3Q4AFY"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "rejected_output_sha256": "65c1b390a9e03beafccf8d4c94a7497ee2b8608b0938d63f0c8e8b3d003908ad"
+}

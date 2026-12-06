@@ -1,0 +1,646 @@
+{
+  "calls_used": 7,
+  "evidence_sha256": "d6a1d05c3269ccf3c6b8b95c9ccac0bbf5fa3331c68449af7e02b77e8bf6919c",
+  "generated_at": "2026-12-06T15:31:51Z",
+  "generator": {
+    "claude_code_version": "2.1.337 (Claude Code)",
+    "model_id": "claude-opus-5-5",
+    "model_id_source": "operator",
+    "tool": "interactive Claude Code"
+  },
+  "key": "fe9496b6310a4cca60cc489886ae73edfca1358264663b1fd1e70c27b3ba17eb",
+  "output": {
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "claims": [
+      {
+        "claim_id": "C1",
+        "evidence_ids": [
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000005",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000009",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000013",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000017",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000020",
+          "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000024"
+        ],
+        "text": "In this visit, several searches submitted from the home page each returned no results; a later search returned a result, which was opened and led to the financials page, where statement goal events appear."
+      },
+      {
+        "claim_id": "C2",
+        "evidence_ids": [
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000005",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000009",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000013",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000017",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000020",
+          "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000025"
+        ],
+        "text": "In this visit, several searches submitted from the home page each returned no results; a later search returned a result, which was opened and led to the financials page, where a statement goal event appears."
+      },
+      {
+        "claim_id": "C3",
+        "evidence_ids": [
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000005",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000009",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000013",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000017",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000020",
+          "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000025"
+        ],
+        "text": "In this visit, several searches submitted from the home page each returned no results; a later search returned a result, which was opened and led to the financials page, where a statement goal event appears."
+      },
+      {
+        "claim_id": "C4",
+        "evidence_ids": [
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000005",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000009",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000013",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000017",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000020",
+          "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000024"
+        ],
+        "text": "In this visit, several searches submitted from the home page each returned no results; a later search returned a result, which was opened and led to the financials page, where statement goal events appear."
+      },
+      {
+        "claim_id": "C5",
+        "evidence_ids": [
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000001",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000005",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000008",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000013",
+          "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015"
+        ],
+        "text": "This contrast visit started on the financials page, with no search events in its selected timeline; statement goal events appear, followed by a tab switch and a period change."
+      },
+      {
+        "claim_id": "C6",
+        "evidence_ids": [
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000001",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000005",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000008",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000013",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000018",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000022",
+          "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024"
+        ],
+        "text": "This contrast visit started on the financials page, with no search events in its selected timeline; it moved across several statement tabs and changed the period, with goal events appearing along the way."
+      },
+      {
+        "claim_id": "C7",
+        "evidence_ids": [
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000005",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000010",
+          "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013"
+        ],
+        "text": "This contrast visit started on the home page; its search returned a result straight away, which was opened and led to the financials page, where a statement goal event appears."
+      }
+    ],
+    "counterexamples": [],
+    "journeys": [
+      {
+        "breakpoint_evidence_id": "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000005",
+        "claim_ids": [
+          "C1"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to find a company by search and open its financial statements; the events suggest this but do not state it.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-NCVD3F2QAUAQSTZU5MMB4FKEE4",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000001",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000002"
+            ],
+            "label": "Visit starts on the home page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000003",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000004",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000005",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000006"
+            ],
+            "label": "Search submitted; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000007",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000008",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000009",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000010",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000011",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000012",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000013",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000014"
+            ],
+            "label": "Further searches with other queries; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000015",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000016",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000017",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000018"
+            ],
+            "label": "A shorter query returns a result"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000019",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000020",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000021",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000022",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000023"
+            ],
+            "label": "Result opened; financials page loads"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000024",
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000025"
+            ],
+            "label": "Statement goal events appear on the default statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-NCVD3F2QAUAQSTZU5MMB4FKEE4:000026"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000005",
+        "claim_ids": [
+          "C2"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to find a company by search and open its financial statements; the events suggest this but do not state it.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-PQSD2QBXWO4DGRM3R6S7EN7GXU",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000001",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000002"
+            ],
+            "label": "Visit starts on the home page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000003",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000004",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000005",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000006"
+            ],
+            "label": "Search submitted; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000007",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000008",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000009",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000010",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000011",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000012",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000013",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000014"
+            ],
+            "label": "Further searches with other queries; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000015",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000016",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000017",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000018"
+            ],
+            "label": "A shorter query returns a result"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000019",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000020",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000021",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000022",
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000023"
+            ],
+            "label": "Result opened; financials page loads"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000025"
+            ],
+            "label": "Statement goal event appears on the default statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-PQSD2QBXWO4DGRM3R6S7EN7GXU:000026"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000005",
+        "claim_ids": [
+          "C3"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to find a company by search and open its financial statements; the events suggest this but do not state it.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-SYN6LKHD2XHUV6IMHORPLZEVKJ",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000001",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000002"
+            ],
+            "label": "Visit starts on the home page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000003",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000004",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000005",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000006"
+            ],
+            "label": "Search submitted; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000007",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000008",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000009",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000010",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000011",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000012",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000013",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000014"
+            ],
+            "label": "Further searches with other queries; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000015",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000016",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000017",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000018"
+            ],
+            "label": "A shorter query returns a result"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000019",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000020",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000021",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000022",
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000023"
+            ],
+            "label": "Result opened; financials page loads"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000025"
+            ],
+            "label": "Statement goal event appears on the default statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-SYN6LKHD2XHUV6IMHORPLZEVKJ:000026"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000005",
+        "claim_ids": [
+          "C4"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to find a company by search and open its financial statements; the events suggest this but do not state it.",
+        "recovered": true,
+        "sample": "primary",
+        "session_id": "SES-VHEB7CFDHX4YXGTTCRE6HEOXY5",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000001",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000002"
+            ],
+            "label": "Visit starts on the home page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000003",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000004",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000005",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000006"
+            ],
+            "label": "Search submitted; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000007",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000008",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000009",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000010",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000011",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000012",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000013",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000014"
+            ],
+            "label": "Further searches with other queries; no results returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000015",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000016",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000017",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000018"
+            ],
+            "label": "A shorter query returns a result"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000019",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000020",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000021",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000022",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000023"
+            ],
+            "label": "Result opened; financials page loads"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000024",
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000025"
+            ],
+            "label": "Statement goal events appear on the default statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-VHEB7CFDHX4YXGTTCRE6HEOXY5:000026"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C5"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to view financial statements across tabs and periods; intent is not stated in the events.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000001",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000002",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000003"
+            ],
+            "label": "Visit starts on the financials page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000004",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000005",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000006"
+            ],
+            "label": "Layout shift recorded, then statement goal events appear"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000007",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000008",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000009",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000010",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000011"
+            ],
+            "label": "Switch to the balance sheet tab; goal events appear"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000012",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000013",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000014",
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000015"
+            ],
+            "label": "Quarterly period selected; period goal event appears"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2DI3HVSEOQCRINAAXC7GW6BVNV:000016"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C6"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to view several financial statements and a different period; intent is not stated in the events.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000001",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000002",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000003"
+            ],
+            "label": "Visit starts on the financials page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000004",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000005",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000006"
+            ],
+            "label": "Layout shift recorded, then statement goal events appear"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000007",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000008",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000009",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000010",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000011"
+            ],
+            "label": "Switch to the balance sheet tab; goal events appear"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000012",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000013",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000014",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000015",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000016"
+            ],
+            "label": "Switch to the cash flow tab; goal events appear"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000017",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000018",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000019",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000020"
+            ],
+            "label": "Return to the default statement tab; goal event appears"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000021",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000022",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000023",
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000024"
+            ],
+            "label": "Quarterly period selected; period goal event appears"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-2TIOUQHYBJPEOVRQFV2U642HMA:000025"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      },
+      {
+        "breakpoint_evidence_id": null,
+        "claim_ids": [
+          "C7"
+        ],
+        "goal_certainty": "medium",
+        "inferred_goal": "Possibly to find a company by search and open its financial statements; the events suggest this but do not state it.",
+        "recovered": null,
+        "sample": "contrast",
+        "session_id": "SES-3LKKR3JXLTSHFHN7FF27HFNCDD",
+        "steps": [
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000001",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000002"
+            ],
+            "label": "Visit starts on the home page"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000003",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000004",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000005",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000006"
+            ],
+            "label": "Search submitted; a result is returned"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000007",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000008",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000009",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000010",
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000011"
+            ],
+            "label": "Result opened; financials page loads"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000013"
+            ],
+            "label": "Statement goal event appears on the default statement tab"
+          },
+          {
+            "evidence_ids": [
+              "EV:SES-3LKKR3JXLTSHFHN7FF27HFNCDD:000014"
+            ],
+            "label": "Visit ends"
+          }
+        ],
+        "visible_outcome": "goal_visible"
+      }
+    ],
+    "limitations": [
+      "Timelines hold selected evidence only, so events outside them may have happened.",
+      "The visits used for contrast are not paired with the struggling visits; some started on the financials page and never used search in their selected timeline.",
+      "Query text is tokenised, so whether the searches sought the same company is not shown."
+    ],
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "schema_version": "1.0",
+    "shared_pattern": "In each struggling visit, searches from the home page returned no results several times in a row with different queries; a later, shorter query returned a result, which was opened and led to the financials page where statement goal events appear. Visitors may also have been looking up different items on purpose."
+  },
+  "output_sha256": "ca0c8c1d96cc956a583ca18ab58530226bad6f437f267d039e8f9afad5afcf10",
+  "preimage": {
+    "agent_id": "agent-2-customer-journey",
+    "correction_codes": null,
+    "evidence_rules_version": 1,
+    "instruction_sha256": "7ec695fbcbbacd560251ff811174dfdfec1e36c916c8397251dde90801481187",
+    "key_version": 1,
+    "output_schema_sha256": "e3db11af908b1685a677e2a8aebbea621f826c0fb671d1173c90cc9a939275ef",
+    "pack_sha256": "f4c7706f454a39c9e30faab12e9b7629353a1f9e8c992b2b7331dd9dc650fb92",
+    "role": "journey",
+    "run_id": "RUN-YGXW4TC32GOAXT2MD7KPHTXWNS",
+    "task": {
+      "contrast_session_ids": [
+        "SES-2DI3HVSEOQCRINAAXC7GW6BVNV",
+        "SES-2TIOUQHYBJPEOVRQFV2U642HMA",
+        "SES-3LKKR3JXLTSHFHN7FF27HFNCDD"
+      ],
+      "issue": {
+        "cluster_ids": [
+          "CL-home-unknown-S03",
+          "CL-home-unknown-S04"
+        ],
+        "component": "unknown",
+        "components": [
+          "unknown"
+        ],
+        "harmless_explanations": [
+          "Visitors may be looking up several different items on purpose."
+        ],
+        "issue_id": "ISS-002",
+        "page_id": "home",
+        "severity": "medium",
+        "severity_status": "partial",
+        "title": "Series of searches from the home page",
+        "why_flagged": "The same visits submit a series of searches, each followed by a further flagged event."
+      },
+      "limitations": [
+        "partial_timeline",
+        "unmatched_contrasts"
+      ],
+      "primary_session_ids": [
+        "SES-NCVD3F2QAUAQSTZU5MMB4FKEE4",
+        "SES-PQSD2QBXWO4DGRM3R6S7EN7GXU",
+        "SES-SYN6LKHD2XHUV6IMHORPLZEVKJ",
+        "SES-VHEB7CFDHX4YXGTTCRE6HEOXY5"
+      ],
+      "supplementary_incomplete_session_ids": []
+    },
+    "view": "all_observed"
+  },
+  "requests": []
+}
